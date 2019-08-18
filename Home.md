@@ -1,13 +1,34 @@
-[Treasure2-1.12.2/src/resources/treasure2-github-logo.png]
-
 # About
+[[https://github.com/gottsch/gottsch-minecraft-Treasure/blob/master/Treasure2-1.12.2/src/resources/treasure2-github-logo.png]]
 <p align="center">  
   Who doesn't like finding <b>loot</b>?  It is always fun to find <b>free stuff</b>!
 </p>
 
 <b>Treasure2!</b> adds to the thrill of discovery in Minecraft. This mod adds various new and rare <b>chests of treasure</b> to be discovered. The chests are secured by a various assortment of <b>locks</b> and can only be unlocked by finding the corresponding <b>keys</b>.
 
+# Rarities
+
 # Chests
+Chests of various shapes and sizes can be discovered. Each chest having a different rarity which determines the likelihood of it being generated and the quality of its treasure. Each chest can have a varying number of locks that will require the appropriate key(s) to open.
+
+The current list of chests is: 
+
+**Wood Chest** (Common),
+**Crate** (Uncommon),
+**Moldy Crate** (Common),
+**Ironbound Chest** (Uncommon),
+**Pirate Chest** (Scarce),
+**Iron Strongbox** (Scarce),
+**Wither Chest** (Scarce),
+**Gold Strongbox** (Rare),
+**Safe** (Rare),
+**Dread Pirate Chest** (Epic),
+**Compressor Chest** (Epic),
+**Skull Chest** (Scarce),
+**Gold Skull** Chest (Rare),
+**Cauldron** Chest (Epic)
+
+Chests can be discovered in Graveyards, below the graveyard in treasure Pits (think Oak Island), in Sunken Ships or other underwater ruin. 
 
 # Keys
 
