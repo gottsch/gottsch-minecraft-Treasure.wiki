@@ -6,10 +6,17 @@
 
 <b>Treasure2!</b> adds to the thrill of discovery in Minecraft. This mod adds various new and rare <b>chests of treasure</b> to be discovered. The chests are secured by a various assortment of <b>locks</b> and can only be unlocked by finding the corresponding <b>keys</b>.
 
-#Config
-Starting with v1.7.0 all config files have been merged into one main config (treasure-cX.X.cfg).
+# Config
+Beginning with v1.7.0 all config files have been merged into one main config (treasure2-cX.X.cfg). The config filename is appended with a version so that any developmental updates to the config will not interfere with previous versions.
 
 # Rarities
+There are five (5) levels of rarity that apply to chests, keys, locks, loot tables and structures.
+
+** Common **
+** Uncommon **
+** Scarce **
+** Rare **
+** Epic **
 
 # Chests
 Chests of various shapes and sizes can be discovered. Each chest having a different rarity which determines the likelihood of it being generated and the quality of its treasure. Each chest can have a varying number of locks that will require the appropriate key(s) to open.
