@@ -6,6 +6,9 @@
 
 <b>Treasure2!</b> adds to the thrill of discovery in Minecraft. This mod adds various new and rare <b>chests of treasure</b> to be discovered. The chests are secured by a various assortment of <b>locks</b> and can only be unlocked by finding the corresponding <b>keys</b>.
 
+#Config
+Starting with v1.7.0 all config files have been merged into one main config (treasure-cX.X.cfg).
+
 # Rarities
 
 # Chests
