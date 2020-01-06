@@ -12,33 +12,33 @@ Beginning with v1.7.0 all config files have been merged into one main config (tr
 # Rarities
 There are five (5) levels of rarity that apply to chests, keys, locks, loot tables and structures.
 
-** Common **
-** Uncommon **
-** Scarce **
-** Rare **
-** Epic **
+**Common**  
+**Uncommon**  
+**Scarce**   
+**Rare**  
+**Epic**
 
 # Chests
 Chests of various shapes and sizes can be discovered. Each chest having a different rarity which determines the likelihood of it being generated and the quality of its treasure. Each chest can have a varying number of locks that will require the appropriate key(s) to open.
 
 The current list of chests is: 
 
-**Wood Chest** (Common),
-**Crate** (Uncommon),
-**Moldy Crate** (Common),
-**Ironbound Chest** (Uncommon),
-**Pirate Chest** (Scarce),
-**Iron Strongbox** (Scarce),
-**Wither Chest** (Scarce),
-**Gold Strongbox** (Rare),
-**Safe** (Rare),
-**Dread Pirate Chest** (Epic),
-**Compressor Chest** (Epic),
-**Skull Chest** (Scarce),
-**Gold Skull** Chest (Rare),
+**Wood Chest** (Common)  
+**Moldy Crate** (Common)  
+**Crate** (Uncommon)  
+**Ironbound Chest** (Uncommon)  
+**Pirate Chest** (Scarce)  
+**Iron Strongbox** (Scarce)  
+**Wither Chest** (Scarce)  
+**Skull Chest** (Scarce)  
+**Gold Strongbox** (Rare)  
+**Safe** (Rare)  
+**Gold Skull** Chest (Rare)  
+**Dread Pirate Chest** (Epic)  
+**Compressor Chest** (Epic)  
 **Cauldron** Chest (Epic)
 
-Chests can be discovered in Graveyards, below the graveyard in treasure Pits (think Oak Island), in Sunken Ships or other underwater ruin. 
+Chests can be discovered in Graveyards, below the graveyard in treasure Pits (think [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery)), in Sunken Ships or in surface/underwater Ruins. 
 
 # Keys
 
