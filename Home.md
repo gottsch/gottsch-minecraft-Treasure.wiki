@@ -38,7 +38,7 @@ The current list of chests is: 
 **Compressor Chest** (Epic)  
 **Cauldron** Chest (Epic)
 
-Chests can be discovered in Graveyards, below the graveyard in treasure Pits (think [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery)), in Sunken Ships or in surface/underwater Ruins. 
+Chests can be discovered in [Graveyards](#graveyards), below the graveyard in treasure [Pits](#pits) (think [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery)), in [Sunken Ships](#ships) or in surface/underwater [Ruins](#ruins). 
 
 # Keys
 
@@ -47,6 +47,14 @@ Chests can be discovered in Graveyards, below the graveyard in treasure Pits (th
 # Locks
 
 # Coins and Wishing Wells
+
+# Graveyards
+
+# Pits
+
+# Ruins
+
+# Ships
 
 # Fog
 
