@@ -65,11 +65,11 @@ You can view the key's attributes by hovering over the item in your inventory.
 * **Wither** (Scarce)
 
 ### keys > specials list
-**[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
-**Thief's Lock Pick**
-**Skeleton Key**
-**Metallurgist's Key**
-**Jewelled Key**
+* **[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
+* **Thief's Lock Pick**
+* **Skeleton Key**
+* **Metallurgist's Key**
+* **Jewelled Key**
 
 # Key Ring
 A key ring is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
@@ -80,16 +80,16 @@ You can view the lock's attributes by hovering over the item in your inventory.
 You can re-use locks to protect your own loot that is stored in treasure chests.
 
 ### locks > list
-**Wood Lock** (Common)
-**Stone Lock** (Common)
-**Iron Lock** (Uncommon)
-**Gold Lock** (Scarce)
-**Diamond Lock** (Rare)
-**Emerald Lock** (Rare)
-**Ruby Lock** (Epic)
-**Sapphire Lock** (Epic )
-**Spider Lock** (Scarce)
-**Wither Lock** (Scarce)
+* **Wood Lock** (Common)
+* **Stone Lock** (Common)
+* **Iron Lock** (Uncommon)
+* **Gold Lock** (Scarce)
+* **Diamond Lock** (Rare)
+* **Emerald Lock** (Rare)
+* **Ruby Lock** (Epic)
+* **Sapphire Lock** (Epic )
+* **Spider Lock** (Scarce)
+* **Wither Lock** (Scarce)
 
 ### locks > attributes
 * "name" - the name of the lock.  
@@ -98,7 +98,7 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 * (**TODO - Add image of item data)**.  
 
 # Coins, Gems, Pearls and Wishing Wells
-**Coins** (Silver and Gold), **Gems** (Ruby and Sapphire), and **Pearls** (White and Black) can be found as loot in treasure chests. All of these can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot is in this order: Silver Coin, Gold Coin, Ruby or Sapphire, White Pearl, Black Pearl.
+**Coins** (Silver and Gold), **Gems** (Ruby and Sapphire), and **Pearls** (White and Black) can be found as loot in treasure chests. All of these can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: Silver Coin -> Gold Coin -> Ruby or Sapphire -> White Pearl -> Black Pearl.
 
 # Graveyards
 
@@ -116,9 +116,9 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 Paintings.
 
 # Mobs
-**Wooden Chest Mimic**
-**Pirate Chest Mimic**
-**Bound Soul**
+* **Wooden Chest Mimic**
+* **Pirate Chest Mimic**
+* **Bound Soul**
 
 # Meta Files
 
@@ -129,12 +129,18 @@ Paintings.
 # Recipes
 
 # Decay Rulesets
-**Decay Rulesets** allow you to control how treasure structures decay when they are generated. There are 3 rulesets that come bundled with the mod -> default_ruleset (medium decay), aged_ruleset (light decay), and ruinous_ruleset (heavy decay).
-A ruleset is made up of a few properties and a list of decayRules.
+**Decay Rulesets** allow you to control how treasure structures decay when they are generated. There are 3 rulesets that come bundled with the mod -> default_ruleset (medium decay), aged_ruleset (light decay), and ruinous_ruleset (heavy decay). These file can be found at [Minecraft install folder]/config/treasure2/decay/
+
+A ruleset is made up of a few properties and a list of decayRules:
 
 ### ruleset > properties
 * "name" - the name of the ruleset.
 * "verticalDecayRate" - the minimum and maximum rate which the decay increases by, as the y position increases in the structure. A value will be randomized between the min. and max. values.
+* "initialBlockStrength" - all blocks have a "strength", which when drops below the "blockStrengthThreshold" value, the block is removed. This is the the initial strength that a block begins with. (TODO rephrase)
+* "blockStrengthThresold" - when the block strength drop below with value, it is removed (replaced with air).
+* "blockStrengthDecayRate" - the minimum and maximum rate at which a block's strength decays. A value will be randomized between the min. and max. values.
+* "blockStrengthDistanceDecayRate" - the minimum and maximum rate that a block loses strength as the distance from "wall" blocks increases.
+* "decayRules" - a set of rules to determine how a block decays into other blocks.
 ### Ex. partial of default_ruleset.json
     {
       "name": "default",
