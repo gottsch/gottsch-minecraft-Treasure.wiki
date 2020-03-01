@@ -133,14 +133,6 @@ Paintings.
 
 A ruleset is made up of a few properties and a list of decayRules:
 
-### ruleset > properties
-* "name" - the name of the ruleset.
-* "verticalDecayRate" - the minimum and maximum rate which the decay increases by, as the y position increases in the structure. A value will be randomized between the min. and max. values.
-* "initialBlockStrength" - all blocks have a "strength", which when drops below the "blockStrengthThreshold" value, the block is removed. This is the the initial strength that a block begins with. (TODO rephrase)
-* "blockStrengthThresold" - when the block strength drop below with value, it is removed (replaced with air).
-* "blockStrengthDecayRate" - the minimum and maximum rate at which a block's strength decays. A value will be randomized between the min. and max. values.
-* "blockStrengthDistanceDecayRate" - the minimum and maximum rate that a block loses strength as the distance from "wall" blocks increases.
-* "decayRules" - a set of rules to determine how a block decays into other blocks.
 ### Ex. partial of default_ruleset.json
     {
       "name": "default",
@@ -173,3 +165,18 @@ A ruleset is made up of a few properties and a list of decayRules:
         ...
       }
     }
+
+### ruleset properties
+* "name" - the name of the ruleset.
+* "verticalDecayRate" - the minimum and maximum rate which the decay increases by, as the y position increases in the structure. A value will be randomized between the min. and max. values.
+* "initialBlockStrength" - this is the the initial strength that a block begins with. When a block's strength drops below the "blockStrengthThreshold" value, the block is removed.
+* "blockStrengthThresold" - when the block strength drop below with value, it is removed (replaced with air).
+* "blockStrengthDecayRate" - the minimum and maximum rate at which a block's strength decays as it decyas from one block to another. A value will be randomized between the min. and max. values.
+* "blockStrengthDistanceDecayRate" - the minimum and maximum rate that a block loses strength as the distance from "wall" blocks increases.
+* "decayRules" - a set of rules to determine how a block decays into other blocks.
+
+### ruleset > decayRules properties
+* *block name* - the name of the block being decayed. ex. "minecraft:stonebrick".
+* "decayIterations" - the number of times an attempt is made to decay the block.
+* "decayProbability" - the probability that a block will decay.
+* "decayBlocks" - an ordered list of block id/states that a block decays into. 
