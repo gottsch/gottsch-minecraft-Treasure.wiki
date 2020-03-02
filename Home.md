@@ -111,22 +111,57 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 # Wither Trees
 
 # Mist
+Mists generate in certain areas, such as graveyards and wither groves. They can be dispersed by using a series of torches around their source.
+ (All mists render on the client only).
+* **Mist** or fog encompasses graveyards. This mist is white in color and is benign - it is for effect only.
+* **Poison Mist** can be found surrounding wither trees. It is green in color and will inflict poison on you if you pass through it.
+* **Wither Mist** can be found surrounding the main wither tree. It is black in color and will inflict wither on you if you pass through it.
 
 # Collectibles
-Paintings.
+(TODO)
 
 # Mobs
 * **Wooden Chest Mimic**
 * **Pirate Chest Mimic**
 * **Bound Soul**
 
-# Meta Files
-
 # Loot Tables
+All chest and wishing well loot tables have been exposed for customization. They can be found at [Minecraft install folder]/config/treasure2/loot_tables/[modid]/[rarity]/. Under each *rarity* subfolder there are 1 or more loot table .json files. These can be edited or new files added. A random file (by rarity) will be selected when populating a chest. 
+
+# Meta Files
+A meta file filename must match it's owning structure's filename, like blockstate, model and item files must match filenames.
+(TODO)
+### Ex. tower1.json
+    {
+      "name": "tower1",
+      "description": "",
+      "author": "gottsch",
+      "archetypes": ["surface"],
+      "type": "ruin",
+      "themes": ["dungeon"],
+      "rarities": ["common"],
+      "biomeWhiteList": [],
+      "biomeBlackList": [],
+      "decayRuleSetName": ["default_ruleset", "aged_ruleset", "ruinous_ruleset"]
+    }
+
+### meta file properties
+* "name" - name of structure (not used in game).
+* "description" - description of structure (not used in game).
+* "author" - name of the creator of the structure (not used in game).
+* "archetypes" - list of main types that the structure belongs to. Values = surface | submerged | subterranean | float | (TODO) (required)
+* "type" - the type of structure. A categorization. (not used)
+* "themes" -  a list of themes. Used to determine the block set to used. (not used)
+* "rarities" - a list of rarities of the structure. Used to determine the likelihood of generation. (not used)
+* "biomeWhiteList" - a list of allowed biomes to generate in. Mutually exclusive with biome black list. Supercedes black list if both values are populated. (optional)
+* "biomeBlackList" - a list of disallowed biomes to generate in. (optional)
+* "decayRuleSetName" - a list of decay rulesets to use for decay processing. (optional)
 
 # Structures / NBTs
+(TODO)
 
 # Recipes
+(TODO)
 
 # Decay Rulesets
 **Decay Rulesets** allow you to control how treasure structures decay when they are generated. There are 3 rulesets that come bundled with the mod -> default_ruleset (medium decay), aged_ruleset (light decay), and ruinous_ruleset (heavy decay). These file can be found at [Minecraft install folder]/config/treasure2/decay/
@@ -175,8 +210,12 @@ A ruleset is made up of a few properties and a list of decayRules:
 * "blockStrengthDistanceDecayRate" - the minimum and maximum rate that a block loses strength as the distance from "wall" blocks increases.
 * "decayRules" - a set of rules to determine how a block decays into other blocks.
 
+In the above ruleset, a block has an initial strength of 100. If the structure is 5 blocks high, the block strength at y=5 will be 50-75 (because the vertical decay rate is a random number between 5-10 * 5 height). If the block is 2 blocks away from a "wall" block (*a wall block is a block that has a supporting block beneath it*), then its strength will be further reduced by 22-30 (blockStrengthDistanceDecayRate * (distance-1)). If the block has decayed, say from stonebrick to mossy stonebrick, it's strength would be further reduced by 12.5-20 (decayStrengthDecayRate * 1). So the blocks final strength would be between -20 and 10.5. If at <= 0 then it would be removed from the structure.
+
 ### ruleset > decayRules properties
 * *block name* - the name of the block being decayed. ex. "minecraft:stonebrick".
 * "decayIterations" - the number of times an attempt is made to decay the block.
 * "decayProbability" - the probability that a block will decay.
-* "decayBlocks" - an ordered list of block id/states that a block decays into. 
+* "decayBlocks" - an ordered list of block id/states that a block decays into.
+
+In the above decayRules for stonebrick, a "roll" would be performed 5x. If a "roll" of 20 or less was rolled 3x, the current block would decay into cobblestone as it is the third block in the list.
