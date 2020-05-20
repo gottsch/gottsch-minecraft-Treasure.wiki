@@ -67,11 +67,35 @@ You can view the key's attributes by hovering over the item in your inventory.
 
 ### keys > specials list
 * **[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
-* **Thief's Lock Pick**
-* **Skeleton Key**
-* **Metallurgist's Key**
+  * Unlocks **common** and **uncommon** locks
+  * Rarity = common
+  * Breakable = true
+  * Craftable = true
+  * Success Probability: common = 24%, uncommon = 12%
+* **[Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
+  * Unlocks **common**, **uncommon** and **scarce** locks
+  * Rarity = uncommon
+  * Breakable = true
+  * Craftable = true
+  * Success Probability: common = 32%, uncommon = 24%, scarce = 16% 
+* **[Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)**
+  * Unlocks **common**, **uncommon**, **scarce**, and **rare** (excluding wither) locks
+  * Rarity = rare
+  * Breakable = false
+  * Craftable = false
+  * Success Probability = 90%
+* **[Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)**
+  * Unlocks all **metal** locks (iron and gold)
+  * Rarity = rare
+  * Breakable = false
+  * Craftable = false
+  * Success Probability = 90%
 * **Jewelled Key**
-
+  * Unlocks all **gem** locks (diamond, emerald, ruby, sapphire)
+  * Rarity = epic
+  * Breakable = false
+  * Craftable = false
+  * Success Probability = 90%
 # Key Ring
 A key ring is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
 
