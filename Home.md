@@ -39,6 +39,7 @@ Chests of various shapes and sizes can be discovered. Each chest having a differ
 * **Compressor Chest** (Epic)
 * **Cauldron** Chest (Epic)
 * **Spider** Chest (Rare)
+* **Viking** Chest (Uncommon)
 
 Chests can be discovered in [Graveyards](#graveyards), below the graveyard in treasure [Pits](#pits) (think [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery)), in [Sunken Ships](#ships) or in surface/underwater [Ruins](#ruins). 
 
