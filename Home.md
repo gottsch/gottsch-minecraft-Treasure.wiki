@@ -49,9 +49,11 @@ You can view the key's attributes by hovering over the item in your inventory.
 
 ### keys > attributes
 * "name" - the name of the key.  
-* "rarity" - the [rarity](#Rarities) of the key.  
-* (**TODO - Finish)**.  
-* (**TODO - Add image of item data)**.   
+* "category" - the category that the key belongs to. Can be one of: BASIC, METALS, GEMS, MAGIC, POTION, MOB, CRYPTID, MYTHICAL, WITHER, UNIQUE. (Currently only basic, metals, gems, mob and wither are used).
+* "rarity" - the [rarity](#Rarities) of the key. Indicates the likelihood of finding the key in treasure loot.
+* "breakable" - indicates whether the key can break. Keys will break if the success probability is not met or if used in the incorrect lock(s).
+* "craftable" - indicates whether the key can be crafted.
+* "max. uses" - the number of times a key can be used successfully or unsuccessfully.
 
 ### keys > standard list
 * **Wood Key** (Common)
