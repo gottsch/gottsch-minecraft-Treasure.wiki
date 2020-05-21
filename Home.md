@@ -120,12 +120,12 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 
 ### locks > attributes
 * "name" - the name of the lock.  
-* "rarity" - the [rarity](#Rarities) of the lock.  
-* (**TODO - Finish)**.  
-* (**TODO - Add image of item data)**.  
+* "category" - the category that the lock belongs to. Can be one of: BASIC, METALS, GEMS, MAGIC, POTION, MOB, CRYPTID, MYTHICAL, WITHER, UNIQUE. (Currently only basic, metals, gems, mob and wither are used).
+* "rarity" - the [rarity](#Rarities) of the lock. Determines which locks are used when generating chests. ie a chest with a rare loot table will use rare locks.
+* "craftable" - indicates whether the key can be crafted.
 
 # Coins, Gems, Pearls and Wishing Wells
-**Coins** (Silver and Gold), **Gems** (Ruby and Sapphire), and **Pearls** (White and Black) can be found as loot in treasure chests. All of these can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: Silver Coin -> Gold Coin -> Ruby or Sapphire -> White Pearl -> Black Pearl.
+**Coins** (Silver and Gold), **Gems** (Ruby and Sapphire), and **Pearls** (White and Black) can be found as loot in treasure chests. Coins and Pearls can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: Silver Coin -> Gold Coin -> White Pearl -> Black Pearl.
 
 # Graveyards
 
