@@ -127,6 +127,12 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 # Coins, Gems, Pearls and Wishing Wells
 **Coins** (Silver ![silver_coin](https://user-images.githubusercontent.com/17928819/82674449-4f7a1780-9c11-11ea-97a4-1f4f9c3e4afd.png) and Gold ![gold_coin](https://user-images.githubusercontent.com/17928819/82674109-d2e73900-9c10-11ea-9472-47e0ae34ceec.png)), **Gems** (Ruby ![ruby](https://user-images.githubusercontent.com/17928819/82674540-77697b00-9c11-11ea-8818-d5394640ded8.png) and Sapphire ![sapphire](https://user-images.githubusercontent.com/17928819/82674537-746e8a80-9c11-11ea-918b-38dcfb8df084.png)), and **Pearls** (White ![white_pearl_10](https://user-images.githubusercontent.com/17928819/82674601-90722c00-9c11-11ea-9144-2df28c98e923.png) and Black ![black_pearl_10](https://user-images.githubusercontent.com/17928819/82674612-9405b300-9c11-11ea-8224-9a1669fde2c8.png)) can be found as loot in treasure chests. **Coins** and **Pearls** can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: **Silver Coin** -> **Gold Coin** -> **White Pearl** -> **Black Pearl**.
 
+# Charms
+**Coming in version 1.12.0**
+
+# Pouches
+**Coming in version 1.12.0**
+
 # Graveyards
 
 # Pits
