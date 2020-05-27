@@ -137,13 +137,16 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time the chests  are buried, but lower tier chests can sometimes be found on the surface. Gravestones emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate its health as long as it is within a specific radius of the gravestone that it is bound to.
 
 # Pits
-Pits are found under surface markers such as [graveyards](#Graveyards) and [ruins](#Ruins). A pit consists of layers of logs, sand, and gravel. This is based off the treasure of [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery) in Nova Scotia, Canada. Pits can range in in depth, with the higher tier, rarer chests found deeper. Excavating pits can be dangerous as they can be trapped. 
+Pits are found under surface markers such as [graveyards](#Graveyards) and crypts. A pit consists of layers of logs, sand, and gravel. This is based off the treasure of [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery) in Nova Scotia, Canada. Pits can range in depth, with the higher tier, rarer chests found deeper. Excavating pits can be dangerous as they can be trapped. 
 
 # Ruins
+Ruins can be both above ground and underground. By default, ruins are subject to the (decay rulesets)[# Decay_Rulesets) so that they will have a range in their state of decay. Treasure chests are found within the ruins.
 
 # Ships
+Ships can be found sunken in the ocean and sometimes found on beaches.
 
 # Wither Trees
+Wither trees (or groves) are like a mini-biome. They consist of a main wither tree and surrounded by regular wither trees. Regular wither tree spawn [poison mist](#Mist) and the main wither tree spawns [wither mist](#Mist). Buried below the wither trees is the treasure chest. Wither branches and roots can be used to create a [Wither Key](#Keys). [Wither Locks](#Locks) can only be unlocked by Wither Keys.
 
 # Mist
 Mists generate in certain areas, such as graveyards and wither groves. They can be dispersed by using a series of torches around their source.
@@ -160,7 +163,7 @@ Mists generate in certain areas, such as graveyards and wither groves. They can 
 * **Pirate Chest Mimic**
 * **Bound Soul**
 
-# Loot Tabls
+# Loot Tables
 All chest and wishing well loot tables have been exposed for customization. They can be found at [Minecraft install folder]/config/treasure2/loot_tables/[modid]/[rarity]/. Under each *rarity* subfolder there are 1 or more loot table .json files. These can be edited or new files added. A random file (by rarity) will be selected when populating a chest. 
 
 # Meta Files
