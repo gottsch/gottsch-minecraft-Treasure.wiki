@@ -134,9 +134,10 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 **Coming in version 1.12.0**
 
 # Graveyards
-Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time they are buried, but lower tier chests can sometimes be found on the surface. Gravestone emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate as long as it is within a specific radius of the gravestone that it is bound to.
+Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time the chests  are buried, but lower tier chests can sometimes be found on the surface. Gravestones emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate its health as long as it is within a specific radius of the gravestone that it is bound to.
 
 # Pits
+Pits are found under surface markers such as [graveyards](#Graveyards) and [ruins](#Ruins). A pit consists of layers of logs, sand, and gravel. This is based off the treasure of [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery) in Nova Scotia, Canada. Pits can range in in depth, with the higher tier, rarer chests found deeper. Excavating pits can be dangerous as they can be trapped. 
 
 # Ruins
 
