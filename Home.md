@@ -134,6 +134,7 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 **Coming in version 1.12.0**
 
 # Graveyards
+Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time they are buried, but lower tier chests can sometimes be found on the surface. Gravestone emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate as long as it is within a specific radius of the gravestone that it is bound to.
 
 # Pits
 
@@ -158,7 +159,7 @@ Mists generate in certain areas, such as graveyards and wither groves. They can 
 * **Pirate Chest Mimic**
 * **Bound Soul**
 
-# Loot Tables
+# Loot Tabls
 All chest and wishing well loot tables have been exposed for customization. They can be found at [Minecraft install folder]/config/treasure2/loot_tables/[modid]/[rarity]/. Under each *rarity* subfolder there are 1 or more loot table .json files. These can be edited or new files added. A random file (by rarity) will be selected when populating a chest. 
 
 # Meta Files
