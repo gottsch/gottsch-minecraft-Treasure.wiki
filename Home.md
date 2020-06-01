@@ -140,10 +140,10 @@ Graveyards are one of the surface markers that indicate a treasure is in the are
 Pits are found under surface markers such as [graveyards](#Graveyards) and crypts. A pit consists of layers of logs, sand, and gravel. This is based off the treasure of [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery) in Nova Scotia, Canada. Pits can range in depth, with the higher tier, rarer chests found deeper. Excavating pits can be dangerous as they can be trapped. Pits can also have structures (rooms) at the bottom. You can configure the likelihood of structures generating by editing the **[config](config/#06_pits)**.
 
 # Ruins
-Ruins can be both above ground and underground. By default, ruins are subject to the (decay rulesets)[# Decay_Rulesets) so that they will have a range in their state of decay. Treasure chests are found within the ruins.
+Ruins can be both above ground and underground. By default, ruins are subject to the [decay rulesets](#Decay-Rulesets) so that they will have a range in their state of decay. Treasure chests are found within the ruins.
 
 # Ships
-Ships can be found sunken in the ocean and sometimes found on beaches.
+Ships can be found sunken in the ocean and sometimes found on beaches. [Decay rulesets](#Decay-Rulesets) can also be applied to ships, by enabling the option in the ship's nbt file.
 
 # Wither Trees
 Wither trees (or groves) are like a mini-biome. They consist of a main wither tree and surrounded by regular wither trees. Regular wither tree spawn [poison mist](#Mist) and the main wither tree spawns [wither mist](#Mist). Buried below the wither trees is the treasure chest. Wither branches and roots can be used to create a [Wither Key](#Keys). [Wither Locks](#Locks) can only be unlocked by Wither Keys.
@@ -246,7 +246,7 @@ A ruleset is made up of a few properties and a list of decayRules:
 * "verticalDecayRate" - the minimum and maximum rate which the decay increases by, as the y position increases in the structure. A value will be randomized between the min. and max. values.
 * "initialBlockStrength" - this is the the initial strength that a block begins with. When a block's strength drops below the "blockStrengthThreshold" value, the block is removed.
 * "blockStrengthThresold" - when the block strength drop below with value, it is removed (replaced with air).
-* "blockStrengthDecayRate" - the minimum and maximum rate at which a block's strength decays as it decyas from one block to another. A value will be randomized between the min. and max. values.
+* "blockStrengthDecayRate" - the minimum and maximum rate at which a block's strength decays as it decays from one block to another. A value will be randomized between the min. and max. values.
 * "blockStrengthDistanceDecayRate" - the minimum and maximum rate that a block loses strength as the distance from "wall" blocks increases.
 * "decayRules" - a set of rules to determine how a block decays into other blocks.
 
