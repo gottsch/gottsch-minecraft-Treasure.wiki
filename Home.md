@@ -166,6 +166,8 @@ Mists generate in certain areas, such as graveyards and wither groves. They can 
 # Loot Tables
 All chest and wishing well loot tables have been exposed for customization. They can be found at [Minecraft install folder]/config/treasure2/loot_tables/[modid]/[rarity]/. Under each *rarity* subfolder there are 1 or more loot table .json files. These can be edited or new files added. A random file (by rarity) will be selected when populating a chest. 
 
+NOTE: Loot tables are <u>not</u> related strictly to chests by rarity. Ex. a Common chest could use a Common <u>or</u> Uncommon loot table. A Rare chest could use a Rare <u>or</u> Scarce loot table.
+
 # Meta Files
 A meta file filename must match it's owning structure's filename, like blockstate, model and item files must match filenames.
 (TODO)
