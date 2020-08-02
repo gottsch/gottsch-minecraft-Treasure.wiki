@@ -130,6 +130,11 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 # Charms
 **Coming in version 1.12.0**
 
+Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png)
+Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png)
+Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png)
+Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png)
+
 # Pouches
 **Coming in version 1.12.0**
 
