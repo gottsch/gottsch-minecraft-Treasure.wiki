@@ -129,14 +129,35 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 
 # Charms
 **Coming in version 1.12.0**
-
+[TODO]
 Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png)
 Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png)
 Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png)
 Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png)
 
+**Special Charms**
+* Angel Blessed
+* Miner's Friend
+* Fool's Coin
+* Medic's Token
+* Salandaar's Ward
+* Dwarven Talisman
+* Adephagia's Bounty
+* Mirtha's Torch
+
 # Pouches
 **Coming in version 1.12.0**
+[TODO]
+Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png)
+Lucky Pouch ![image](https://user-images.githubusercontent.com/17928819/89136477-f7f60300-d501-11ea-995e-7a2b84eb1704.png)
+Apprentice's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136483-004e3e00-d502-11ea-9229-3d94cbfb0727.png)
+Master's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136488-08a67900-d502-11ea-88a9-8052f3621552.png)
+
+_Pouch Inventory_ <br/>
+![image](https://user-images.githubusercontent.com/17928819/89136851-bf572900-d503-11ea-9ee0-7f1d779f1773.png)
+
+_Master's Pouch Inventory_ <br/>
+![image](https://user-images.githubusercontent.com/17928819/89137258-7d2ee700-d505-11ea-8a66-dc903806b7dd.png)
 
 # Graveyards
 Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time the chests  are buried, but lower tier chests can sometimes be found on the surface. Gravestones emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate its health as long as it is within a specific radius of the gravestone that it is bound to.
