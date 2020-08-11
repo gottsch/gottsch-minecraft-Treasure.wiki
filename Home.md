@@ -136,10 +136,17 @@ Charms were introduced in version 1.12.0. A **Charm** is an item that adds buffs
 Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png),
 Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png),
 Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png), and
-Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png)
+Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png). 
+Each type of charmed item can have one or more buffs, with Charmed Silver Coin having the least and weakest, then Gold, then Ruby & Sapphire. These can be configured in the loot tables.
 
 **Buffs / De-buffs**
-* 
+* Healing: Lesser, Healing, Greater, Grand, Salandaar's Convalescence
+* Shielding: Durable, Stout, Hardened, Powerful, Armadillo
+* Fullness: Fullness, Sated, Overfed, Gorged, Bursting
+* Harvesting: Minor, Harvesting, Major, Grand, Glorious
+* Illuminating: Lesser, Illuminating, Greater, Grand, Glorious
+* Decay: Lesser, Decay, Greater, Perishing
+
 **Special Charms**
 * Angel Blessed
 * Miner's Friend
