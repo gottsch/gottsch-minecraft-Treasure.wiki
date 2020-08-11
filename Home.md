@@ -7,6 +7,10 @@ Who doesn't like finding <b>loot</b>? It is always fun to find <b>free stuff</b>
 
 The objective to **Treasure2!** is simple - find hidden treasure chests and get the loot!. Treasure chests may be secured by a various assortment of **[locks](#Locks)** and can only be unlocked by finding the corresponding **[keys](#Keys)**. Finding the correct keys is an adventure unto itself.
 
+_Current Versions_
+**Minecraft**: **1.12.2**
+**Forge**: **14.23.5.2768**
+
 # Config
 Beginning with v1.7.0 all config files have been merged into one main config (treasure2-cX.X.cfg). The config filename is appended with a version so that any developmental updates to the config that may cause conflicts will not interfere with previous versions. See the [config page](Config) for more detatils.
 
@@ -128,13 +132,14 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 **Coins** (Silver ![silver_coin](https://user-images.githubusercontent.com/17928819/82674449-4f7a1780-9c11-11ea-97a4-1f4f9c3e4afd.png) and Gold ![gold_coin](https://user-images.githubusercontent.com/17928819/82674109-d2e73900-9c10-11ea-9472-47e0ae34ceec.png)), **Gems** (Ruby ![ruby](https://user-images.githubusercontent.com/17928819/82674540-77697b00-9c11-11ea-8818-d5394640ded8.png) and Sapphire ![sapphire](https://user-images.githubusercontent.com/17928819/82674537-746e8a80-9c11-11ea-918b-38dcfb8df084.png)), and **Pearls** (White ![white_pearl_10](https://user-images.githubusercontent.com/17928819/82674601-90722c00-9c11-11ea-9144-2df28c98e923.png) and Black ![black_pearl_10](https://user-images.githubusercontent.com/17928819/82674612-9405b300-9c11-11ea-8224-9a1669fde2c8.png)) can be found as loot in treasure chests. **Coins** and **Pearls** can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: **Silver Coin** -> **Gold Coin** -> **White Pearl** -> **Black Pearl**.
 
 # Charms
-**Coming in version 1.12.0**
-[TODO]
-Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png)
-Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png)
-Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png)
+Charms were introduced in version 1.12.0. A **Charm** is an item that adds buffs/de-buffs when held or in a slotted [Pouch](#Pouches) that is held. There are four Charmed items:
+Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png),
+Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png),
+Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png), and
 Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png)
 
+**Buffs / De-buffs**
+* 
 **Special Charms**
 * Angel Blessed
 * Miner's Friend
