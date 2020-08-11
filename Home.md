@@ -146,12 +146,10 @@ Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/1
 * Mirtha's Torch
 
 # Pouches
-**Coming in version 1.12.0**
-[TODO]
-Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png)
-Lucky Pouch ![image](https://user-images.githubusercontent.com/17928819/89136477-f7f60300-d501-11ea-995e-7a2b84eb1704.png)
-Apprentice's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136483-004e3e00-d502-11ea-9229-3d94cbfb0727.png)
-Master's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136488-08a67900-d502-11ea-88a9-8052f3621552.png)
+Pouches were introduced in version 1.12.0. Pouches can hold [Coins](#Coins-Gems-Pearls-and-Wishing-Wells), [Gems](#Coins-Gems-Pearls-and-Wishing-Wells), [Pearls](#Coins-Gems-Pearls-and-Wishing-Wells) and [Charms](#Charms), saving valuable main inventory space. There are four kinds of pouches: Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png),
+Lucky Pouch ![image](https://user-images.githubusercontent.com/17928819/89136477-f7f60300-d501-11ea-995e-7a2b84eb1704.png),
+Apprentice's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136483-004e3e00-d502-11ea-9229-3d94cbfb0727.png), and
+Master's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136488-08a67900-d502-11ea-88a9-8052f3621552.png). The first acts a standard container, the latter three each have an increasing number of special slots where you can place [Charms](#Charms). When a pouch is held in one of your hands, any Charms in the pouch slots will be activated.
 
 _Pouch Inventory_ <br/>
 ![image](https://user-images.githubusercontent.com/17928819/89136851-bf572900-d503-11ea-9ee0-7f1d779f1773.png)
