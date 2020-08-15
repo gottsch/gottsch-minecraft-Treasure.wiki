@@ -60,16 +60,16 @@ You can view the key's attributes by hovering over the item in your inventory.
 * "max. uses" - the number of times a key can be used successfully or unsuccessfully.
 
 ### keys > standard list
-* **Wood Key** (Common)
-* **Stone Key** (Common)
-* **Iron Key** (Uncommon)
-* **Gold Key** (Scarce)
-* **Diamond** (Rare)
-* **Emerald** (Rare)
-* **Ruby** (Epic)
-* **Sapphire** (Epic )
-* **Spider** (Scarce)
-* **Wither** (Scarce)
+* ![wood_key](https://user-images.githubusercontent.com/17928819/90302177-793e8580-de72-11ea-9467-92c779492b39.png) **Wood Key** (Common)
+* ![stone_key](https://user-images.githubusercontent.com/17928819/90302181-7e033980-de72-11ea-88e7-a9bcd02e9877.png) **Stone Key** (Common)
+* ![iron_key](https://user-images.githubusercontent.com/17928819/90302195-83f91a80-de72-11ea-9ddf-23b5979385df.png) **Iron Key** (Uncommon)
+* ![gold_key](https://user-images.githubusercontent.com/17928819/90302198-86f40b00-de72-11ea-95ec-3412ada7a9a4.png) **Gold Key** (Scarce)
+* ![diamond_key](https://user-images.githubusercontent.com/17928819/90302263-fff36280-de72-11ea-9223-2e21586fadeb.png) **Diamond** (Rare)
+* ![emerald_key](https://user-images.githubusercontent.com/17928819/90302265-041f8000-de73-11ea-9957-15a819eceb8c.png) **Emerald** (Rare)
+* ![ruby_key](https://user-images.githubusercontent.com/17928819/90302267-08e43400-de73-11ea-8ed2-e3693a1664be.png) **Ruby** (Epic)
+* ![sapphire_key](https://user-images.githubusercontent.com/17928819/90302268-0c77bb00-de73-11ea-97ce-053f58b3e763.png) **Sapphire** (Epic )
+* ![spider_key](https://user-images.githubusercontent.com/17928819/90302321-60829f80-de73-11ea-84a6-25906b15fcb1.png) **Spider** (Scarce)
+* ![wither_key](https://user-images.githubusercontent.com/17928819/90302323-637d9000-de73-11ea-9c33-ee323bf9e832.png) **Wither** (Scarce)
 
 ### keys > specials list
 * **[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
@@ -96,12 +96,13 @@ You can view the key's attributes by hovering over the item in your inventory.
   * Breakable = false
   * Craftable = false
   * Success Probability = 90%
-* **Jewelled Key**
+* ![jewelled_key](https://user-images.githubusercontent.com/17928819/90302309-40eb7700-de73-11ea-9539-6c16421774e7.png) **Jewelled Key**
   * Unlocks all **gem** locks (diamond, emerald, ruby, sapphire)
   * Rarity = epic
   * Breakable = false
   * Craftable = false
   * Success Probability = 90%
+
 # Key Ring
 A key ring is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
 
