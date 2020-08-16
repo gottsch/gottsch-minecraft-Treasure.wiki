@@ -238,7 +238,12 @@ A meta file filename must match it's owning structure's filename, like blockstat
 (TODO)
 
 # Recipes
-(TODO)
+**(TODO)**
+The **Treasure Tool** is a special item used in recipes to remove recipe collisions between vanilla minecraft and mods. It is used in most all the recipes in Treasure2.
+
+| Recipes             ||
+:-------------------------:|:-------------------------:
+|Treasure Tool|![treasure_tool_recipe](https://user-images.githubusercontent.com/17928819/90326146-dad62100-df52-11ea-8dcb-877e115063c6.png)|
 
 # Decay Rulesets
 **Decay Rulesets** allow you to control how treasure structures decay when they are generated. There are 3 rulesets that come bundled with the mod -> default_ruleset (medium decay), aged_ruleset (light decay), and ruinous_ruleset (heavy decay). These file can be found at [Minecraft install folder]/config/treasure2/decay/
