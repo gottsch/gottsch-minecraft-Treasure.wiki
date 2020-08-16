@@ -72,25 +72,25 @@ You can view the key's attributes by hovering over the item in your inventory.
 * ![wither_key](https://user-images.githubusercontent.com/17928819/90302323-637d9000-de73-11ea-9c33-ee323bf9e832.png) **Wither** (Scarce)
 
 ### keys > specials list
-* **[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
+* **![pilferers_lock_pick](https://user-images.githubusercontent.com/17928819/90325497-541d4600-df4a-11ea-8e65-d158f6b508dd.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
   * Unlocks **common** and **uncommon** locks
   * Rarity = common
   * Breakable = true
   * Craftable = true
   * Success Probability: common = 24%, uncommon = 12%
-* **[Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
+* **![thiefs_lock_pick](https://user-images.githubusercontent.com/17928819/90325498-54b5dc80-df4a-11ea-87bc-c884aaa12e98.png) [Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
   * Unlocks **common**, **uncommon** and **scarce** locks
   * Rarity = uncommon
   * Breakable = true
   * Craftable = true
   * Success Probability: common = 32%, uncommon = 24%, scarce = 16% 
-* **[Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)**
+* **![skeleton_key](https://user-images.githubusercontent.com/17928819/90325501-5d0e1780-df4a-11ea-9722-d84eb67d4cf3.png) [Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)**
   * Unlocks **common**, **uncommon**, **scarce**, and **rare** (excluding wither) locks
   * Rarity = rare
   * Breakable = false
   * Craftable = false
   * Success Probability = 90%
-* **[Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)**
+* **![metallurgists_key](https://user-images.githubusercontent.com/17928819/90325500-5d0e1780-df4a-11ea-9a80-767ea63e8d18.png) [Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)**
   * Unlocks all **metal** locks (iron and gold)
   * Rarity = rare
   * Breakable = false
