@@ -1,4 +1,4 @@
-[[https://github.com/gottsch/gottsch-minecraft-Treasure/blob/master/Treasure2-1.12.2/src/resources/treasure2-github-logo.png]]
+[[https://github.com/gottsch/gottsch-minecraft-Treasure/blob/master/src/resources/treasure2-github-logo.png]]
 
 # Treasure2
 <p align="center">
