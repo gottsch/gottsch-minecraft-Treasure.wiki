@@ -239,11 +239,23 @@ A meta file filename must match it's owning structure's filename, like blockstat
 
 # Recipes
 **(TODO)**
-The **Treasure Tool** is a special item used in recipes to remove recipe collisions between vanilla minecraft and mods. It is used in most all the recipes in Treasure2.
+The **Treasure Tool** is a special item used in recipes to remove collisions between Treasure2 recipes and vanilla minecraft and other mods recipes. It is used in most all the recipes in Treasure2.
 
 | Recipes             ||
 :-------------------------:|:-------------------------:
 |Treasure Tool|![treasure_tool_recipe](https://user-images.githubusercontent.com/17928819/90326146-dad62100-df52-11ea-8dcb-877e115063c6.png)|
+|Pilferer's Lock Pick|![pilferers_lock_pick_recipe](https://user-images.githubusercontent.com/17928819/90353172-91013f80-e013-11ea-922a-8b6037180d0e.png)|
+|Thief's Lock Pick|![thiefs_lock_pick_recipe](https://user-images.githubusercontent.com/17928819/90353460-4207da00-e014-11ea-94c2-73bb4fc754b7.png)|
+|Spider Key||
+|Wither Key||
+|Ruby Key||
+|Sapphire Key||
+|Key Ring||
+|Pouch||
+|Skull Chest||
+|Gold Skull Chest||
+|Gravestone||
+|Wither Planks||
 
 # Decay Rulesets
 **Decay Rulesets** allow you to control how treasure structures decay when they are generated. There are 3 rulesets that come bundled with the mod -> default_ruleset (medium decay), aged_ruleset (light decay), and ruinous_ruleset (heavy decay). These file can be found at [Minecraft install folder]/config/treasure2/decay/
