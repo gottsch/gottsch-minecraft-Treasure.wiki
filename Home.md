@@ -104,7 +104,7 @@ You can view the key's attributes by hovering over the item in your inventory.
   * Success Probability = 90%
 
 # Key Ring
-A key ring is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
+A key ring ![key_ring](https://user-images.githubusercontent.com/17928819/90845773-c61fd180-e334-11ea-8f01-16f9c528cd6a.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
 
 # Locks
 **Locks** are used to lock treasure chests. All locks have a corresponding [Key](#Keys) that it is used to unlock it. However, certain locks can be unlocked by special keys and lock picks.
@@ -251,7 +251,7 @@ The **Treasure Tool** is a special item used in recipes to remove collisions bet
 |Ruby Key|![ruby_key_recipe](https://user-images.githubusercontent.com/17928819/90845160-886e7900-e333-11ea-9f69-a6cc47d2826a.png)|
 |Sapphire Key|![sapphire_key_recipe](https://user-images.githubusercontent.com/17928819/90845402-fe72e000-e333-11ea-8300-1c8ab0154264.png)|
 |Key Ring||
-|Pouch||
+|Pouch|![pouch_recipe](https://user-images.githubusercontent.com/17928819/90845623-675a5800-e334-11ea-9354-548eda3c60b5.png)|
 |Skull Chest||
 |Gold Skull Chest||
 |Gravestone||
