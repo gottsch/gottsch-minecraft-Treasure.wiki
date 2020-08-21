@@ -119,10 +119,10 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 * ![diamond_lock](https://user-images.githubusercontent.com/17928819/90846433-1d727180-e336-11ea-96ce-b9acd931b38e.png) **Diamond Lock** (Rare)
 * ![emerald_lock](https://user-images.githubusercontent.com/17928819/90846440-206d6200-e336-11ea-9047-874a2d9a9907.png)
  **Emerald Lock** (Rare)
-* **Ruby Lock** (Epic)
-* **Sapphire Lock** (Epic )
-* **Spider Lock** (Scarce)
-* **Wither Lock** (Scarce)
+* ![ruby_lock2](https://user-images.githubusercontent.com/17928819/90847213-00d73900-e338-11ea-932b-70948ee54af6.png) **Ruby Lock** (Epic)
+* ![sapphire_lock2](https://user-images.githubusercontent.com/17928819/90847208-003ea280-e338-11ea-8403-9cbe6e74699f.png) **Sapphire Lock** (Epic )
+* ![spider_lock](https://user-images.githubusercontent.com/17928819/90847207-003ea280-e338-11ea-99cd-77521e9f31a8.png) **Spider Lock** (Scarce)
+* ![wither_lock](https://user-images.githubusercontent.com/17928819/90847203-ffa60c00-e337-11ea-9d9a-9e74ef19fd01.png) **Wither Lock** (Scarce)
 
 ### locks > attributes
 * "name" - the name of the lock.  
