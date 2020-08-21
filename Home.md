@@ -112,12 +112,13 @@ You can view the lock's attributes by hovering over the item in your inventory.
 You can re-use locks to protect your own loot that is stored in treasure chests.
 
 ### locks > list
-* **Wood Lock** (Common)
-* **Stone Lock** (Common)
-* **Iron Lock** (Uncommon)
-* **Gold Lock** (Scarce)
-* **Diamond Lock** (Rare)
-* **Emerald Lock** (Rare)
+* ![wood_lock](https://user-images.githubusercontent.com/17928819/90846387-016ed000-e336-11ea-96e9-58a722c44be2.png) **Wood Lock** (Common)
+* ![stone_lock2](https://user-images.githubusercontent.com/17928819/90846668-a2f62180-e336-11ea-8f95-041fa45a5419.png) **Stone Lock** (Common)
+* ![iron_lock](https://user-images.githubusercontent.com/17928819/90846416-1481a000-e336-11ea-961f-d66c931e2d1a.png) **Iron Lock** (Uncommon)
+* ![gold_lock](https://user-images.githubusercontent.com/17928819/90846423-18152700-e336-11ea-8a33-cbab7e618b5e.png) **Gold Lock** (Scarce)
+* ![diamond_lock](https://user-images.githubusercontent.com/17928819/90846433-1d727180-e336-11ea-96ce-b9acd931b38e.png) **Diamond Lock** (Rare)
+* ![emerald_lock](https://user-images.githubusercontent.com/17928819/90846440-206d6200-e336-11ea-9047-874a2d9a9907.png)
+ **Emerald Lock** (Rare)
 * **Ruby Lock** (Epic)
 * **Sapphire Lock** (Epic )
 * **Spider Lock** (Scarce)
