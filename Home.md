@@ -247,9 +247,9 @@ The **Treasure Tool** is a special item used in recipes to remove collisions bet
 |Pilferer's Lock Pick|![pilferers_lock_pick_recipe](https://user-images.githubusercontent.com/17928819/90353172-91013f80-e013-11ea-922a-8b6037180d0e.png)|
 |Thief's Lock Pick|![thiefs_lock_pick_recipe](https://user-images.githubusercontent.com/17928819/90353460-4207da00-e014-11ea-94c2-73bb4fc754b7.png)|
 |Spider Key|![spider_key_recipe](https://user-images.githubusercontent.com/17928819/90354329-002c6300-e017-11ea-9b2c-a7ef59551318.png)|
-|Wither Key||
-|Ruby Key||
-|Sapphire Key||
+|Wither Key|![wither_key_recipe](https://user-images.githubusercontent.com/17928819/90843733-4b54b780-e330-11ea-8d2c-e326c6ac1b57.png)|
+|Ruby Key|![ruby_key_recipe](https://user-images.githubusercontent.com/17928819/90845160-886e7900-e333-11ea-9f69-a6cc47d2826a.png)|
+|Sapphire Key|![sapphire_key_recipe](https://user-images.githubusercontent.com/17928819/90845402-fe72e000-e333-11ea-8300-1c8ab0154264.png)|
 |Key Ring||
 |Pouch||
 |Skull Chest||
