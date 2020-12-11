@@ -314,3 +314,15 @@ In the above ruleset, a block has an initial strength of 100. If the structure i
 * "decayBlocks" - an ordered list of block id/states that a block decays into.
 
 In the above decayRules for stonebrick, a "roll" would be performed 5x. If a "roll" of 20 or less was rolled 3x, the current block would decay into cobblestone as it is the third block in the list.
+
+# Commands
+
+## Spawn Chest Command
+`Usage: /t2-chest <x> <y> <z> [-rarity <rarity>] [-facing <facing>] [-chest <chest>] [-locked] [-sealed]`
+
+* **rarity**: determines chest and loot
+* **facing**: the direction the chest is facing (v1.14.0+)
+* **chest**: override which chest to use (loot is still dependent on rarity) (v1.14.0+)
+* **locked**: will the chest have locks (v1.14.0+)
+* **sealed**: is the chest sealed ie. generates loot on first open (v1.14.0+)
+(note: a locked chest is sealed, but a sealed chest is not necessarily locked ie. you can have a loot generating chest without locks).
