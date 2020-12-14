@@ -1,6 +1,7 @@
 ***
 > **Spoiler Alert!** - This section contains information that is meant to be discovered during the course of playing the mod.
 ***
+
 Charms can be applied to Silver Coins, Gold Coins, Rubies and Sapphires. There are two types of charms and charmed items - Standard and Special. Standard charmed items are dynamically generated in treasure chests\loot tables and can not be accessed in the Treasure tab. Standard charmed items can have a single charm or multiple and of differing levels. Special charmed items are specific, rare items with multiple standard and special level (and beyond) charms.
 
 This is a list of the the Charms currently in Treasure2.
