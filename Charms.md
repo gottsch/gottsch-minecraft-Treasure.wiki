@@ -1,4 +1,6 @@
-
+***
+> **Spoiler Alert!** - This section contains information that is meant to be discovered during the course of playing the mod.
+***
 Charms can be applied to Silver Coins, Gold Coins, Rubies and Sapphires. There are two types of charms and charmed items - Standard and Special. Standard charmed items are dynamically generated in treasure chests\loot tables and can not be accessed in the Treasure tab. Standard charmed items can have a single charm or multiple and of differing levels. Special charmed items are specific, rare items with multiple standard and special level (and beyond) charms.
 
 This is a list of the the Charms currently in Treasure2.
@@ -18,6 +20,9 @@ This is a list of the the Charms currently in Treasure2.
 |---| ------| ----------- | ----- | ------- |
 | 1 | Salandaar's Charm of Convalescence | heals 0.5 hearts/sec | Hearts | <table><tr><td>**Amount**</td><td>300</td></tr></table> |
 | 2 | Shield of the Armadillo | absorbs x% of damage | Damage | <table><tr><td>**Percent**</td><td>80%</tr><tr><td>**Amount**</td><td>300</td></tr></table> |
+| 3 | Bursting Fullness | restores 0.5 hunger/sec | Hunger | <table><tr><td>Units</td><td>Hunger</td></tr><tr><td>**Amount**</td><td>300</td></tr></table> |
+| 4 | Glorious Harvesting | harvests x times the drop | Drops | <table><tr><td>**Multiples**</td><td>5</td></tr><tr><td>**Amount**</td><td>75</td></tr></table> |
+| 5 | Glorious Illumination | illuminates every 5 sec | Torches | <table><tr><td>**Amount**</td><td>30</td></tr></table> |
 
 ### Standard Charmed Items
 | # | Name | # of Charms | Levels |
@@ -32,7 +37,9 @@ This is a list of the the Charms currently in Treasure2.
 |---|------|------|--------|-------|
 | 1 | Fool's Coin | Silver Coin | Healing, Decay | 2, 2 |
 | 2 | Angle Blessed Gem | Ruby | Healing, Shielding, Fullness | 4, 4, 4 |
-| 3 | Miner's Friend | | Illumination, Harvesting | 4, 4 |
-| 4 | Medic's Token | | Salandaar's Charm of Convalescence | X |
-| 5 | Sal'anndar's Ward | | Shield of the Armadillo | X |
- 
+| 3 | Miner's Friend | Ruby | Illumination, Harvesting | 4, 4 |
+| 4 | Medic's Token | Gold Coin | Sal'andaar's Charm of Convalescence | X |
+| 5 | Sal'andaar's Ward | Gold Coin | Shield of the Armadillo | X |
+| 6 | Dwarven Talisman | Gold Coin | Glorious Harvesting | X |
+| 7 | Adephagia's Bounty | Gold Coin | Bursting Fullness | X |
+| 8 | Mirtha's Torch | Gold Coin | Glorious Illumination | X |
