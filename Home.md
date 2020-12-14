@@ -1,11 +1,13 @@
 [[https://github.com/gottsch/gottsch-minecraft-Treasure/blob/master/src/resources/treasure2-github-logo.png]]
 
+> This wiki is currenlty under construction. It will probably be perpetually under construction :)
+
 # Treasure2
 <p align="center">
 Who doesn't like finding <b>loot</b>? It is always fun to find <b>free stuff</b>!
 </p>
 
-The objective to **Treasure2!** is simple - find hidden treasure chests and get the loot!. Treasure chests may be secured by a various assortment of **[locks](#Locks)** and can only be unlocked by finding the corresponding **[keys](#Keys)**. Finding the correct keys is an adventure unto itself.
+The objective to **Treasure2!** is simple - find hidden treasure chests and get the loot! Treasure chests may be secured by a various assortment of **[locks](#Locks)** and can only be unlocked by finding the corresponding **[keys](#Keys)**. Finding the correct keys is an adventure unto itself.
 
 _Current Versions_
 **Minecraft**: **1.12.2**
