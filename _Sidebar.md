@@ -2,4 +2,4 @@
 
 ### Gameplay
 Chests<br>
-[Charms](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Charms)<br>
+![skeleton_key](images/items/gold_coin.png) [Charms](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Charms)<br>
