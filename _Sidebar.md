@@ -7,4 +7,4 @@
 
 ### Configuration
 
-![Loot Tables](images/items/config.png) [Loot Tables](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/topics/config/Loot-Tables)<br>
+![Loot Tables](images/items/config.png) [Loot Tables](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Loot-Tables)<br>
