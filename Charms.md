@@ -1,8 +1,21 @@
+_Charms_ are enchantment-like buffs and de-buffs. _Charmed items_ are items that contain one or more charms. Silver Coins, Gold Coins, Rubies and Sapphires can contain charms. There are two types of charms and charmed items - [Standard](#Standard-Charms) and [Special](#Special-Charms). [Standard charmed items](#Standard-Charmed-Items) are dynamically generated in treasure chests\loot tables and can not be accessed in the Treasure tab. [Special charmed items](#Special-Charmed-Items) are specific, rare items with multiple standard and special level (and beyond) charms.
+
+Charms have a "Uses" or "Amount" value, which dictates how many times a charm can be used or how much of something (ex. hearts) a charm can provide. Currently, charms can not be recharged, so once its amount is depleted, it no longer works. 
+>Ex. A level 1 healing charm can provide a total of 20 hearts, replenishing at a rate of 0.5 hearts/second.
+
+An empty charmed coin can still be cast into a well, as it is still a coin.
+
+### Standard Charmed Items
+| # | Name | # of Charms | Levels |
+|---|------|--------|-------|
+| 1 | Silver Coin | 1 | 1, 2 |
+| 2 | Gold Coin | 2 | 1, 2, 3 |
+| 3 | Ruby | 1 | 4 |
+| 4 | Sapphire | - | - |
+
 ***
 > **Spoiler Alert!** - This section contains information that is meant to be discovered during the course of playing the mod.
 ***
-
-Charms can be applied to Silver Coins, Gold Coins, Rubies and Sapphires. There are two types of charms and charmed items - Standard and Special. Standard charmed items are dynamically generated in treasure chests\loot tables and can not be accessed in the Treasure tab. Standard charmed items can have a single charm or multiple and of differing levels. Special charmed items are specific, rare items with multiple standard and special level (and beyond) charms.
 
 This is a list of the the Charms currently in Treasure2.
 
@@ -24,14 +37,6 @@ This is a list of the the Charms currently in Treasure2.
 | 3 | Bursting Fullness | restores 0.5 hunger/sec | Hunger | <table><tr><td>Units</td><td>Hunger</td></tr><tr><td>**Amount**</td><td>300</td></tr></table> |
 | 4 | Glorious Harvesting | harvests x times the drop | Drops | <table><tr><td>**Multiplier**</td><td>5</td></tr><tr><td>**Amount**</td><td>75</td></tr></table> |
 | 5 | Glorious Illumination | illuminates every 5 sec | Torches | <table><tr><td>**Amount**</td><td>30</td></tr></table> |
-
-### Standard Charmed Items
-| # | Name | # of Charms | Levels |
-|---|------|--------|-------|
-| 1 | Silver Coin | 1 | 1, 2 |
-| 2 | Gold Coin | 2 | 1, 2, 3 |
-| 3 | Ruby | 1 | 4 |
-| 4 | Sapphire | | |
 
 ### Special Charmed Items
 | # | Name | Item | Charms | Level |
