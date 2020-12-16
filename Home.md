@@ -61,6 +61,8 @@ You can view the key's attributes by hovering over the item in your inventory.
 * "craftable" - indicates whether the key can be crafted.
 * "max. uses" - the number of times a key can be used successfully or unsuccessfully.
 
+> **Note**: Keys are non-stackable. However, keys are mergeable. By placing 2 keys in an [anvil](https://minecraft.fandom.com/wiki/Anvil) you can merge them, which will combine their max. uses in the resultant key, up to a max of 1000 uses.
+
 ### keys > standard list
 * ![wood_key](https://user-images.githubusercontent.com/17928819/90302177-793e8580-de72-11ea-9467-92c779492b39.png) **Wood Key** (Common)
 * ![stone_key](https://user-images.githubusercontent.com/17928819/90302181-7e033980-de72-11ea-88e7-a9bcd02e9877.png) **Stone Key** (Common)
