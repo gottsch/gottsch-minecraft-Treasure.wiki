@@ -46,6 +46,9 @@ Chests of various shapes and sizes can be discovered. Each chest having a differ
 * **Cauldron** Chest (Epic)
 * **Spider** Chest (Rare)
 * **Viking** Chest (Uncommon)
+* **Cardboard Box** (Common)
+* **Milk Crate** (Common)
+* **Crystal Skull** (Epic)
 
 Chests can be discovered in [Graveyards](#graveyards), below the graveyard in treasure [Pits](#pits) (think [Oak Island](https://en.wikipedia.org/wiki/Oak_Island_mystery)), in [Sunken Ships](#ships) or in surface/underwater [Ruins](#ruins). 
 
@@ -74,6 +77,8 @@ You can view the key's attributes by hovering over the item in your inventory.
 * ![sapphire_key](https://user-images.githubusercontent.com/17928819/90302268-0c77bb00-de73-11ea-97ce-053f58b3e763.png) **Sapphire** (Epic )
 * ![spider_key](https://user-images.githubusercontent.com/17928819/90302321-60829f80-de73-11ea-84a6-25906b15fcb1.png) **Spider** (Scarce)
 * ![wither_key](https://user-images.githubusercontent.com/17928819/90302323-637d9000-de73-11ea-9c33-ee323bf9e832.png) **Wither** (Scarce)
+* **Leaf**
+* **Ember**
 
 ### keys > specials list
 * **![pilferers_lock_pick](https://user-images.githubusercontent.com/17928819/90325497-541d4600-df4a-11ea-8e65-d158f6b508dd.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
@@ -88,24 +93,30 @@ You can view the key's attributes by hovering over the item in your inventory.
   * Breakable = true
   * Craftable = true
   * Success Probability: common = 32%, uncommon = 24%, scarce = 16% 
+* **Lightning Key**
+  * Unlocks all **elemental** locks (wood, stone, leaf, ember)
+  * Rarity = scarce
+  * Breakable = false
+  * Craftable = false
+  * Success Probability = 95%
 * **![skeleton_key](https://user-images.githubusercontent.com/17928819/90325501-5d0e1780-df4a-11ea-9722-d84eb67d4cf3.png) [Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)**
   * Unlocks **common**, **uncommon**, **scarce**, and **rare** (excluding wither) locks
   * Rarity = rare
   * Breakable = false
   * Craftable = false
-  * Success Probability = 90%
+  * Success Probability = 95%
 * **![metallurgists_key](https://user-images.githubusercontent.com/17928819/90325500-5d0e1780-df4a-11ea-9a80-767ea63e8d18.png) [Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)**
   * Unlocks all **metal** locks (iron and gold)
   * Rarity = rare
   * Breakable = false
   * Craftable = false
-  * Success Probability = 90%
+  * Success Probability = 95%
 * ![jewelled_key](https://user-images.githubusercontent.com/17928819/90302309-40eb7700-de73-11ea-9539-6c16421774e7.png) **Jewelled Key**
   * Unlocks all **gem** locks (diamond, emerald, ruby, sapphire)
   * Rarity = epic
   * Breakable = false
   * Craftable = false
-  * Success Probability = 90%
+  * Success Probability = 95%
 
 # Key Ring
 A key ring ![key_ring](https://user-images.githubusercontent.com/17928819/90845773-c61fd180-e334-11ea-8f01-16f9c528cd6a.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
