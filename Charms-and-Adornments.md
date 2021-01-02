@@ -78,7 +78,7 @@ This is a list of the the Charms currently in Treasure2.
 |11| Reflection<br>(v1.15+) | reflects x% of damage to all mobs in y radius | Damage | - | - | - | - |
 |12| Drain<br>(v1.15+) | drains 0.5 hearts from all mobs in y radius | - | - | - | - |
 |13| Ruin<br>(v1.15+) | damages 1 durability of equipment | Durability | - | - | - | - |
-|14| Deprecit<br>(v1.15+) | mobs deal +x% damage | Damage | - | - | - | - |
+|14| Decrepit<br>(v1.15+) | mobs deal +x% damage | Damage | - | - | - | - |
 |15| Dirt<br>(v1.15+) | Dirt | Dirt | - | - | - | - |
 
 
