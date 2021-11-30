@@ -67,27 +67,30 @@ You can view the key's attributes by hovering over the item in your inventory.
 > **Note**: Keys are non-stackable. However, keys are mergeable. By placing 2 keys in an [anvil](https://minecraft.fandom.com/wiki/Anvil) you can merge them, which will combine their max. uses in the resultant key, up to a max of 1000 uses.
 
 ### keys > standard list
-* ![wood_key](https://user-images.githubusercontent.com/17928819/90302177-793e8580-de72-11ea-9467-92c779492b39.png) **Wood Key** (Common)
-* ![stone_key](https://user-images.githubusercontent.com/17928819/90302181-7e033980-de72-11ea-88e7-a9bcd02e9877.png) **Stone Key** (Common)
-* ![iron_key](https://user-images.githubusercontent.com/17928819/90302195-83f91a80-de72-11ea-9ddf-23b5979385df.png) **Iron Key** (Uncommon)
-* ![gold_key](https://user-images.githubusercontent.com/17928819/90302198-86f40b00-de72-11ea-95ec-3412ada7a9a4.png) **Gold Key** (Scarce)
-* ![diamond_key](https://user-images.githubusercontent.com/17928819/90302263-fff36280-de72-11ea-9223-2e21586fadeb.png) **Diamond** (Rare)
-* ![emerald_key](https://user-images.githubusercontent.com/17928819/90302265-041f8000-de73-11ea-9957-15a819eceb8c.png) **Emerald** (Rare)
-* ![ruby_key](https://user-images.githubusercontent.com/17928819/90302267-08e43400-de73-11ea-8ed2-e3693a1664be.png) **Ruby** (Epic)
-* ![sapphire_key](https://user-images.githubusercontent.com/17928819/90302268-0c77bb00-de73-11ea-97ce-053f58b3e763.png) **Sapphire** (Epic )
-* ![spider_key](https://user-images.githubusercontent.com/17928819/90302321-60829f80-de73-11ea-84a6-25906b15fcb1.png) **Spider** (Scarce)
-* ![wither_key](https://user-images.githubusercontent.com/17928819/90302323-637d9000-de73-11ea-9c33-ee323bf9e832.png) **Wither** (Scarce)
-* **Leaf**
-* **Ember**
+* ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key**
+  * Rarity = Common
+  * Category = Elemental
+* ![stone_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png) **Stone Key** (Common | Elemental)
+* ![ember_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key.png) **Ember Key** (Scarce | Elemental)
+* ![leaf_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/leaf_key.png) **Leaf Key** (Uncommon | Elemental)
+* ![iron_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/iron_key.png) **Iron Key** (Uncommon | Metals)
+* ![gold_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key.png) **Gold Key** (Scarce | Metals)
+* ![diamond_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/diamond_key.png) **Diamond** (Rare | Gems)
+* ![emerald_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/emerald_key.png) **Emerald** (Rare | Gems)
+* ![ruby_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ruby_key.png) **Ruby** (Epic | Gems)
+* ![sapphire_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/sapphire_key.png) **Sapphire** (Epic | Gems)
+* ![spider_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/spider_key.png) **Spider** (Scarce | Mob)
+* ![wither_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wither_key.png) **Wither** (Scarce | Wither)
+
 
 ### keys > specials list
-* **![pilferers_lock_pick](https://user-images.githubusercontent.com/17928819/90325497-541d4600-df4a-11ea-8e65-d158f6b508dd.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
+* **![pilferers_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
   * Unlocks **common** and **uncommon** locks
   * Rarity = common
   * Breakable = true
   * Craftable = true
   * Success Probability: common = 24%, uncommon = 12%
-* **![thiefs_lock_pick](https://user-images.githubusercontent.com/17928819/90325498-54b5dc80-df4a-11ea-87bc-c884aaa12e98.png) [Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
+* **![thiefs_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/thiefs_lock_pick.png) [Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
   * Unlocks **common**, **uncommon** and **scarce** locks
   * Rarity = uncommon
   * Breakable = true
@@ -119,7 +122,7 @@ You can view the key's attributes by hovering over the item in your inventory.
   * Success Probability = 95%
 
 # Key Ring
-A key ring ![key_ring](https://user-images.githubusercontent.com/17928819/90845773-c61fd180-e334-11ea-8f01-16f9c528cd6a.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
+A key ring ![key_ring](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/key_ring.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
 
 # Locks
 **Locks** are used to lock treasure chests. All locks have a corresponding [Key](#Keys) that it is used to unlock it. However, certain locks can be unlocked by special keys and lock picks.
