@@ -67,11 +67,9 @@ You can view the key's attributes by hovering over the item in your inventory.
 > **Note**: Keys are non-stackable. However, keys are mergeable. By placing 2 keys in an [anvil](https://minecraft.fandom.com/wiki/Anvil) you can merge them, which will combine their max. uses in the resultant key, up to a max of 1000 uses.
 
 ### keys > standard list
-* ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key**
-  * Rarity = Common
-  * Category = Elemental
+* ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key** (Common | Elemental)
 * ![stone_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png) **Stone Key** (Common | Elemental)
-* ![ember_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key.png) **Ember Key** (Scarce | Elemental)
+* ![ember_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key_item.png) **Ember Key** (Scarce | Elemental)
 * ![leaf_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/leaf_key.png) **Leaf Key** (Uncommon | Elemental)
 * ![iron_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/iron_key.png) **Iron Key** (Uncommon | Metals)
 * ![gold_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key.png) **Gold Key** (Scarce | Metals)
@@ -81,7 +79,6 @@ You can view the key's attributes by hovering over the item in your inventory.
 * ![sapphire_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/sapphire_key.png) **Sapphire** (Epic | Gems)
 * ![spider_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/spider_key.png) **Spider** (Scarce | Mob)
 * ![wither_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wither_key.png) **Wither** (Scarce | Wither)
-
 
 ### keys > specials list
 * **![pilferers_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
