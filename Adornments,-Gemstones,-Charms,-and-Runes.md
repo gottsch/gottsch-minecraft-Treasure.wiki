@@ -2,7 +2,7 @@
 
 > for versions **mc1.12.2-v2.x.x+**
 
-Adornments are small items that someone typically wears on their person - rings, amulets, bracelets, etc. Treasure2 supports [Baubles](https://github.com/Azanor/Baubles). If you have Baubles installed you can equip an adornment by placing it the corresponding Baubles slot, eg. A ring is placed in one of the Ring slots. If you do not have Baubles, you can equip adornments by placing them in your hotbar. Only the first 4 adornments found will be used.
+Adornments are small items that someone typically wears on their person - rings, amulets, bracelets, etc. Treasure2 supports [Baubles](https://github.com/Azanor/Baubles). If you have Baubles installed you can equip an adornment by placing it in the corresponding Baubles slot, eg. A ring is placed in one of the Ring slots. If you do not have Baubles, you can equip adornments by placing them in your hotbar. Only the first 4 adornments found will be used.
 
 ## Durability / Repairing
 Adornments have durability like vanilla tools. However, adornments have a finite number of repairs and once that number is reached the adornment can no longer be repaired and it breaks. An adornment can be repaired on a vanilla anvil using another other adornment. The adornment that is being used as the repair material can have any durability and will repair the original to full durability, eg. Gold Ring (d = 3/100) + Silver Necklace (21/50) = Gold Ring (100/100). The base durability of the adornment is determined by the metal, the number of slots, and the max charm level, unless it is a special adornment, in which case it will have a pre-defined durability.
@@ -17,7 +17,7 @@ Adornments can contain three different types of Charm slot types.
 * **Socket** - this type allows charms to be added, removed and recharged. Charms can be added using a vanilla anvil or a Charming Table.
 
 ### Adding / Removing Charms
-You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla anvil, or by using a Charming Table. See [Charms](#Charms)
+You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla anvil, or by using a [Charming Table](#Charming_Table). Can can remove Charms from an adornment by using a [Charming Table](#Charming_Table) only. See [Charms](#Charms)
 
 *Figure 1. Ring of the Angles adornment tooltip*
 
@@ -48,4 +48,5 @@ You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla 
 
 # Charms
 
-# Runes
+# Runes / Runestones
+Runes / Runestones and can be found in Treasure Chests. Certain higher level adornments allow you to bind a Runestone to it. Runestone differ from Charms in that they act as a buff to an existing Charm or to the adornment, eg. a Runestone might increase the mana of a Charm by 25%, or add an additional Socket slot.
