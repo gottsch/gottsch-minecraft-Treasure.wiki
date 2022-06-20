@@ -47,6 +47,8 @@ You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla 
 >
 
 # Charms
+Charms are magically items that can be used on their own by holding in your hand or added to adornments. Charms can be found individually in Treasure chests or already part of an adornment.
+Each charm has its own mana, which is drawn upon on each use. Different charms consume different amounts of mana per use. Charms are automatically triggered by certain events, eg. when the Player is hit by a mob.
 
 # Runes / Runestones
 Runes / Runestones and can be found in Treasure Chests. Certain higher level adornments allow you to bind a Runestone to it. Runestones differ from Charms in that they act as a buff to an existing Charm or to the adornment, eg. a Runestone might increase the mana of a Charm by 25%, or add an additional Socket slot.
