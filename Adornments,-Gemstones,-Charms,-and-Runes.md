@@ -5,7 +5,7 @@
 Adornments are small items that someone typically wears on their person - rings, amulets, bracelets, etc. Treasure2 supports [Baubles](https://github.com/Azanor/Baubles). If you have Baubles installed you can equip an adornment by placing it in the corresponding Baubles slot, eg. A ring is placed in one of the Ring slots. If you do not have Baubles, you can equip adornments by placing them in your hotbar. Only the first 4 adornments found will be used.
 
 ## Durability / Repairing
-Adornments have durability like vanilla tools. However, adornments have a finite number of repairs and once that number is reached the adornment can no longer be repaired and it breaks. An adornment can be repaired on a vanilla anvil using another other adornment. The adornment that is being used as the repair material can have any durability and will repair the original to full durability, eg. Gold Ring (d = 3/100) + Silver Necklace (21/50) = Gold Ring (100/100). The base durability of the adornment is determined by the metal, the number of slots, and the max charm level, unless it is a special adornment, in which case it will have a pre-defined durability.
+Adornments have durability like vanilla tools. However, adornments have a finite number of repairs and once that number is reached the adornment can no longer be repaired and it breaks. An adornment can be repaired on a vanilla anvil using another adornment. The adornment that is being used as the repair material can have any durability and will repair the original to full durability, eg. Gold Ring (d = 3/100) + Silver Necklace (d = 21/50) = Gold Ring (dd = 100/100). The base durability of the adornment is determined by the metal, the number of slots, and the max charm level, unless it is a special adornment, in which case it will have a pre-defined durability.
 
 ## Upgrading
 Adornments without gemstones can be upgraded by adding a gemstone using the [Jeweler's Bench](#Jewelers_Bench). Using the bench you can also remove the gemstone (which destroys the gemstone), or destroy the adornment and keep the gemstone.
@@ -13,11 +13,11 @@ Adornments without gemstones can be upgraded by adding a gemstone using the [Jew
 ## Slot Types
 Adornments can contain three different types of Charm slot types.
 * **Innate/native** - these are charms that are implicitly part of the adornment. They can not be added, removed nor recharged by the player. Once the charm's **[mana](#charms)** has run out, the charm is removed from the adornment. Innate charms do not display with a heading on the tooltip.
-* **Imbue** - this type allows charms to be added to the adornment with Charm Books. Charms are imbued into the adornment and thus become part of the adornement. Therefor they can not be removed nor recharged. An adornment and charm book can be combined using a vanilla anvil or a Charming Table.
+* **Imbue** - this type allows charms to be added to the adornment with Charm Books. Charms are imbued into the adornment and thus become part of the adornment. Therefor they can not be removed nor recharged. An adornment and charm book can be combined using a vanilla anvil or a Charming Table.
 * **Socket** - this type allows charms to be added, removed and recharged. Charms can be added using a vanilla anvil or a Charming Table.
 
-### Adding / Removing Charms
-You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla anvil, or by using a [Charming Table](#Charming_Table). Can can remove Charms from an adornment by using a [Charming Table](#Charming_Table) only. See [Charms](#Charms)
+### Adding / Removing Charms & Runestones
+You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla anvil, or by using a [Charming Table](#Charming_Table). You can only remove Charms from an adornment by using a [Charming Table](#Charming_Table). See [Charms](#Charms)
 
 *Figure 1. Ring of the Angles adornment tooltip*
 
@@ -37,7 +37,7 @@ You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla 
 >
 >*7. **Charm Recharges**: this is the number of recharges a charm has. eg. R[1/1] = [remaining/max] there is 1 recharge remaining for a total of 1 recharges. When recharged the mana is reset to full.*
 >
->*8.** Charm Stackability**: indicates whether the effects of a charm are stackable or that multiple of the same charm type can be applied per use. + = true, - = false. eg. Greater Healing can be applied multiple times per use if the charm contained multiple healing charms.*
+>*8. **Charm Stackability**: indicates whether the effects of a charm are stackable or that multiple of the same charm type can be applied per use. + = true, - = false. eg. Greater Healing can be applied multiple times per use if the charm contained multiple healing charms.*
 >
 >*9. **Charm Type**: indicates what type of slots the adornment has. Charms without a charm type are innate charms.*
 >
@@ -49,4 +49,17 @@ You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla 
 # Charms
 
 # Runes / Runestones
-Runes / Runestones and can be found in Treasure Chests. Certain higher level adornments allow you to bind a Runestone to it. Runestone differ from Charms in that they act as a buff to an existing Charm or to the adornment, eg. a Runestone might increase the mana of a Charm by 25%, or add an additional Socket slot.
+Runes / Runestones and can be found in Treasure Chests. Certain higher level adornments allow you to bind a Runestone to it. Runestones differ from Charms in that they act as a buff to an existing Charm or to the adornment, eg. a Runestone might increase the mana of a Charm by 25%, or add an additional Socket slot.
+
+| Name | Lore | Rarity |
+| --- | --- | --- |
+| Runestone of the Anvil | Adds Infinite durability to the adornment. | Epic |
+| Runestone of Mana | Adds 25% mana to all charms. | Scarce
+| Runestone of Greater Mana | Adds 50% mana to all charms. | Rare |
+| Runestone of Durability | Adds 25% durability to the adornment. | Scarce |
+| Runestone of Quality | Adds 25% effect (damange, healing, etc) to all charms. | Rare |
+| Runestone of Equipment Mana | Reduces random armor/equipment durability at 2x cost instead of mana. | Rare |
+| Angel Blessed Artifact | Adds 2x mana to all Healing and Shielding charms. Adds Infinite durability. | Legendary |
+| Runestone of Persistence | Removes Curse of Vanishing from adornment. | Epic |
+| Runestone of Capacity | Adds an extra charm socket slot to the adornment. | Rare |
+| Runestone of Double Charge | Doubles the recharges of all charms. | Mythical |
