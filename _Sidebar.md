@@ -5,7 +5,7 @@
 ### Gameplay
 
 <img src="images/chests/crate-chest-profile.png" width="16" alt="Treasure2"/> [Chests](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Chests)<br>
-![Gold Coin](images/items/gold_coin.png) [Charms & Adornments](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Charms-and-Adornments)<br>
+![Gold Coin](images/items/gold_coin.png) [Adornments, Gemstones, Charms, and Runes](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes)<br>
 
 ### Configuration
 
