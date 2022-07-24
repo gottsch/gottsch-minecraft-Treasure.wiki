@@ -8,7 +8,7 @@ Adornments are small items that someone typically wears on their person - rings,
 Adornments have durability like vanilla tools. However, adornments have a finite number of repairs and once that number is reached the adornment can no longer be repaired and it breaks. An adornment can be repaired on a vanilla anvil using another adornment. The adornment that is being used as the repair material can have any durability and will repair the original to full durability, eg. Gold Ring (d = 3/100) + Silver Necklace (d = 21/50) = Gold Ring (dd = 100/100). The base durability of the adornment is determined by the metal, the number of slots, and the max charm level, unless it is a special adornment, in which case it will have a pre-defined durability.
 
 ## Upgrading
-Adornments without gemstones can be upgraded by adding a gemstone using the [Jeweler's Bench](#Jewelers_Bench). Using the bench you can also remove the gemstone (which destroys the gemstone), or destroy the adornment and keep the gemstone.
+Adornments without [gemstones](#Gemstones) can be upgraded by adding a gemstone using the [Jeweler's Bench](#Jewelers_Bench). Using the bench you can also remove the gemstone (which destroys the gemstone), or destroy the adornment and keep the gemstone.
 
 ## Slot Types
 Adornments can contain three different types of Charm slot types.
@@ -46,6 +46,20 @@ You can add a Charm, Charm Book or Runestone to an adornment by using a vanilla 
 >*11. **Runestone Name**: the name of the runestone. Runestones can be added and removed.*
 >
 
+# Gemstones
+There are eight (8) gemstones that can be added to an adornment or used on a [Charming Table](#Charming_Table). Adding a gemstone to an adornment will increase the adornment's max charm level. Only one gemstone can be added to an adornment. The following list displays the gemstones in order of increasing rarity and ability.
+
+* ![Amethyst](images/items/amethyst.png)
+* Diamond
+* Onyx
+* Emerald
+* Ruby
+* Sapphire
+* White Pearl
+* Black Pearl
+
+Amethyst, Onyx, Ruby and Sapphire can be mined (just as vanilla Diamond and Emerald), and all can be found in treasure chests.
+
 # Charms
 Charms are magically items that can be used on their own by holding in your hand or added to adornments. Charms can be found individually in Treasure chests or already part of an adornment.
 Each charm has its own mana, which is drawn upon on each use. Different charms consume different amounts of mana per use. Charms are automatically triggered by certain events, eg. when the Player is hit by a mob.
@@ -59,7 +73,7 @@ Runes / Runestones and can be found in Treasure Chests. Certain higher level ado
 | Runestone of Mana | Adds 25% mana to all charms. | Scarce
 | Runestone of Greater Mana | Adds 50% mana to all charms. | Rare |
 | Runestone of Durability | Adds 25% durability to the adornment. | Scarce |
-| Runestone of Quality | Adds 25% effect (damange, healing, etc) to all charms. | Rare |
+| Runestone of Quality | Adds 25% effect (damage, healing, etc) to all charms. | Rare |
 | Runestone of Equipment Mana | Reduces random armor/equipment durability at 2x cost instead of mana. | Rare |
 | Angel Blessed Artifact | Adds 2x mana to all Healing and Shielding charms. Adds Infinite durability. | Legendary |
 | Runestone of Persistence | Removes Curse of Vanishing from adornment. | Epic |
