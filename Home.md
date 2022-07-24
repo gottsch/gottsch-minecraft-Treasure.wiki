@@ -150,23 +150,17 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 * "rarity" - the [rarity](#Rarities) of the lock. Determines which locks are used when generating chests. ie a chest with a rare loot table will use rare locks.
 * "craftable" - indicates whether the key can be crafted.
 
-# Coins, Gems, Pearls and Wishing Wells
-**Coins** (Silver ![silver_coin](https://user-images.githubusercontent.com/17928819/82674449-4f7a1780-9c11-11ea-97a4-1f4f9c3e4afd.png) and Gold ![gold_coin](https://user-images.githubusercontent.com/17928819/82674109-d2e73900-9c10-11ea-9472-47e0ae34ceec.png)), **Gems** (Ruby ![ruby](https://user-images.githubusercontent.com/17928819/82674540-77697b00-9c11-11ea-8818-d5394640ded8.png) and Sapphire ![sapphire](https://user-images.githubusercontent.com/17928819/82674537-746e8a80-9c11-11ea-918b-38dcfb8df084.png)), and **Pearls** (White ![white_pearl_10](https://user-images.githubusercontent.com/17928819/82674601-90722c00-9c11-11ea-9144-2df28c98e923.png) and Black ![black_pearl_10](https://user-images.githubusercontent.com/17928819/82674612-9405b300-9c11-11ea-8224-9a1669fde2c8.png)) can be found as loot in treasure chests. **Coins** and **Pearls** can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: **Silver Coin** -> **Gold Coin** -> **White Pearl** -> **Black Pearl**.
+# Coins, Gemstones and Wishing Wells
+**Coins** (Copper ![copper_coin](), Silver ![silver_coin](https://user-images.githubusercontent.com/17928819/82674449-4f7a1780-9c11-11ea-97a4-1f4f9c3e4afd.png) and Gold ![gold_coin](https://user-images.githubusercontent.com/17928819/82674109-d2e73900-9c10-11ea-9472-47e0ae34ceec.png)) and [Gemstones](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes) can be found as loot in treasure chests. They can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item.
 
 # Charms
 See [Adornments, Gemstones, Charms and Runes page](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes)
 
 # Pouches
-Pouches were introduced in version 1.12.0. Pouches can hold [Coins](#Coins-Gems-Pearls-and-Wishing-Wells), [Gems](#Coins-Gems-Pearls-and-Wishing-Wells), [Pearls](#Coins-Gems-Pearls-and-Wishing-Wells) and [Charms](#Charms), saving valuable main inventory space. There are four kinds of pouches: Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png),
-Lucky Pouch ![image](https://user-images.githubusercontent.com/17928819/89136477-f7f60300-d501-11ea-995e-7a2b84eb1704.png),
-Apprentice's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136483-004e3e00-d502-11ea-9229-3d94cbfb0727.png), and
-Master's Pouch ![image](https://user-images.githubusercontent.com/17928819/89136488-08a67900-d502-11ea-88a9-8052f3621552.png). The first acts a standard container, the latter three each have an increasing number of special slots where you can place [Charms](#Charms). When a pouch is held in one of your hands, any Charms in the pouch slots will be activated.
+Pouches were introduced in version 1.12.0 and revised in 2.0.0. Pouches can hold [Coins](#Coins-Gems-Pearls-and-Wishing-Wells), [Gems](#Coins-Gems-Pearls-and-Wishing-Wells), [Pearls](#Coins-Gems-Pearls-and-Wishing-Wells), [Adornments]() and [Charms](), saving valuable main inventory space. There is only one kind of pouch item: Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png).
 
 _Pouch Inventory_ <br/>
 ![image](https://user-images.githubusercontent.com/17928819/89136851-bf572900-d503-11ea-9ee0-7f1d779f1773.png)
-
-_Master's Pouch Inventory_ <br/>
-![image](https://user-images.githubusercontent.com/17928819/89137258-7d2ee700-d505-11ea-8a66-dc903806b7dd.png)
 
 # Graveyards
 Graveyards are one of the surface markers that indicate a treasure is in the area. Most of the time the chests  are buried, but lower tier chests can sometimes be found on the surface. Gravestones emit white mist/fog. Graveyards can also spawn [Bound Souls](#Mobs). A Bound Soul can regenerate its health as long as it is within a specific radius of the gravestone that it is bound to.
