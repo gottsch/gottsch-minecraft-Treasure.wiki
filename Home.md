@@ -11,19 +11,24 @@ The objective to **Treasure2!** is simple - find hidden treasure chests and get 
 
 _Current Versions_
 **Minecraft**: **1.12.2**
-**Forge**: **14.23.5.2768**
+**Forge**: **14.23.5.2859**
+> NOTE Treasure2 for MC1.16.5 is not being actively developed, nor supported.
+
+> **NOTE Current documentation references MC1.12.2 version unless otherwise noted.**
 
 # Config
 Beginning with v1.7.0 all config files have been merged into one main config (treasure2-cX.X.cfg). The config filename is appended with a version so that any developmental updates to the config that may cause conflicts will not interfere with previous versions. See the [config page](Config) for more detatils.
 
 # Rarities
-There are five (5) levels of rarity that apply to [chests](#Chests), [keys](#Keys), [locks](#Locks), and [loot tables](#Loot-Tables). These levels give a general indication of the probability that an item will be generated. Corresponding items generally have the same or similar rarity. Ex. a Common chest can be locked with Common and/or Uncommon locks. This chest would use a Common loot table.
+There are seven (7) levels of rarity that apply to [chests](#Chests), [keys](#Keys), [locks](#Locks), [loot tables](#Loot-Tables), [adornments](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes), [charms](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes) and [runes](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes). These levels give a general indication of the probability that an item will be generated. Corresponding items generally have the same or similar rarity. Ex. a Common chest can be locked with Common and/or Uncommon locks. This chest would use a Common loot table.
 
-* **Common**
-* **Uncommon**
-* **Scarce**
-* **Rare**
-* **Epic**
+* **Common** (All)
+* **Uncommon** (All)
+* **Scarce** (All)
+* **Rare** (All)
+* **Epic** (All)
+* **Legendary** (Loot tables, adornments, charms, runes)
+* **Mythical** (Loot tables, adornments, charms, runes)
 
 # Chests
 Chests of various shapes and sizes can be discovered. Each chest having a different rarity which determines the likelihood of it being generated and the quality of its treasure. Each chest can have a varying number of locks that will require the appropriate key(s) to open.
@@ -149,30 +154,7 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 **Coins** (Silver ![silver_coin](https://user-images.githubusercontent.com/17928819/82674449-4f7a1780-9c11-11ea-97a4-1f4f9c3e4afd.png) and Gold ![gold_coin](https://user-images.githubusercontent.com/17928819/82674109-d2e73900-9c10-11ea-9472-47e0ae34ceec.png)), **Gems** (Ruby ![ruby](https://user-images.githubusercontent.com/17928819/82674540-77697b00-9c11-11ea-8818-d5394640ded8.png) and Sapphire ![sapphire](https://user-images.githubusercontent.com/17928819/82674537-746e8a80-9c11-11ea-918b-38dcfb8df084.png)), and **Pearls** (White ![white_pearl_10](https://user-images.githubusercontent.com/17928819/82674601-90722c00-9c11-11ea-9144-2df28c98e923.png) and Black ![black_pearl_10](https://user-images.githubusercontent.com/17928819/82674612-9405b300-9c11-11ea-8224-9a1669fde2c8.png)) can be found as loot in treasure chests. **Coins** and **Pearls** can be thrown into **Wishing Wells** to generate a random loot item. Each type has a different loot table to generate from, depending on their rarity. The quality of loot increases with the rarity of the item: **Silver Coin** -> **Gold Coin** -> **White Pearl** -> **Black Pearl**.
 
 # Charms
-Charms were introduced in version 1.12.0. A **Charm** is an item that adds buffs/de-buffs when held or in a slotted [Pouch](#Pouches) that is held. There are four Charmed items:
-Charmed Silver Coin ![charmed_silver_coin](https://user-images.githubusercontent.com/17928819/89132714-3381d480-d4e4-11ea-9426-87cabe047754.png),
-Charmed Gold Coin ![charmed_gold_coin](https://user-images.githubusercontent.com/17928819/89132720-3aa8e280-d4e4-11ea-8d98-f2e8fee082eb.png),
-Charmed Ruby ![charmed_ruby](https://user-images.githubusercontent.com/17928819/89132721-3d0b3c80-d4e4-11ea-878d-bbcfd417a6f2.png), and
-Charmed Sapphire ![charmed_sapphire](https://user-images.githubusercontent.com/17928819/89132724-3f6d9680-d4e4-11ea-8885-e7531aacd571.png). 
-Each type of charmed item can have one or more buffs, with Charmed Silver Coin having the least and weakest, then Gold, then Ruby & Sapphire. These can be configured in the loot tables.
-
-**Buffs / De-buffs**
-* Healing: Lesser, Healing, Greater, Grand, Salandaar's Convalescence
-* Shielding: Durable, Stout, Hardened, Powerful, Armadillo
-* Fullness: Fullness, Sated, Overfed, Gorged, Bursting
-* Harvesting: Minor, Harvesting, Major, Grand, Glorious
-* Illuminating: Lesser, Illuminating, Greater, Grand, Glorious
-* Decay: Lesser, Decay, Greater, Perishing
-
-**Special Charms**
-* Angel Blessed
-* Miner's Friend
-* Fool's Coin
-* Medic's Token
-* Salandaar's Ward
-* Dwarven Talisman
-* Adephagia's Bounty
-* Mirtha's Torch
+See [Adornments, Gemstones, Charms and Runes page](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes)
 
 # Pouches
 Pouches were introduced in version 1.12.0. Pouches can hold [Coins](#Coins-Gems-Pearls-and-Wishing-Wells), [Gems](#Coins-Gems-Pearls-and-Wishing-Wells), [Pearls](#Coins-Gems-Pearls-and-Wishing-Wells) and [Charms](#Charms), saving valuable main inventory space. There are four kinds of pouches: Pouch ![image](https://user-images.githubusercontent.com/17928819/89136472-ee6c9b00-d501-11ea-9321-44d2b898d321.png),
