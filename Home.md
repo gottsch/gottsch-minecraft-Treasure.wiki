@@ -1,4 +1,4 @@
-[![](https://www.bisecthosting.com/partners/custom-banners/247d1af5-aa58-4e3b-b40a-33672078b388.png)]()
+[![](https://www.bisecthosting.com/partners/custom-banners/247d1af5-aa58-4e3b-b40a-33672078b388.png)](https://bisecthosting.com/gottsch)
 > This wiki is currenlty under construction. It will probably be perpetually under construction :)
 
 # Treasure2
