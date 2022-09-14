@@ -1,5 +1,4 @@
-[[https://github.com/gottsch/gottsch-minecraft-Treasure/blob/master/src/resources/treasure2-github-logo.png]]
-
+<a href="https://discord.gg/CpWXamx"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://www.bisecthosting.com/partners/custom-banners/c2ffda8c-27ac-48b0-9375-bbc58aa4a7df.png" alt="" width="900" height="150" />
 > This wiki is currenlty under construction. It will probably be perpetually under construction :)
 
 # Treasure2
