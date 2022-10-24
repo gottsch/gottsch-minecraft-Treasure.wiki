@@ -14,8 +14,8 @@ You can view the key's attributes by hovering over the item in your inventory.
 
 | |Name|Rarity|Category|Breakable|Craftable|Use On|
 |--|--|--|--|--|--|--|
-|![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png)|Wood Key|Common|Elemental|Yes|No|Wood Lock|
-
+|![wood key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png)|Wood Key|Common|Elemental|Yes|No|Wood Lock|
+|![gold key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key32.png)|Gold Key|Scarce|Metal|Yes|No|Gold Lock|
 ## keys > standard list
 * ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key** (Common | Elemental)
 * ![stone_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png) **Stone Key** (Common | Elemental)
