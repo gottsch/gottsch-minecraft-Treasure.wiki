@@ -1,10 +1,8 @@
-# Keys and Locks
-
-## Keys
+# Keys
 **Keys** are used to unlock [Locks](#Locks). Most keys have a corresponding [Lock](#Locks) that it is able to unlock. However, there are some special keys that have additional unlocking abilities. Ex. unlocking all METAL locks. To use a key, you must **sneak + use** it.
 You can view the key's attributes by hovering over the item in your inventory.
 
-### keys > attributes
+## keys > attributes
 * "name" - the name of the key.
 * "rarity" - the [rarity](#Rarities) of the key. Indicates the likelihood of finding the key in treasure loot.
 * "category" - the category that the key belongs to. Can be one of: BASIC, METALS, GEMS, MAGIC, POTION, MOB, CRYPTID, MYTHICAL, WITHER, UNIQUE. (Currently only basic, metals, gems, mob and wither are used).
@@ -18,7 +16,7 @@ You can view the key's attributes by hovering over the item in your inventory.
 |--|--|--|--|--|--|--|
 |![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png)|Wood Key|Common|Elemental|Yes|No|Wood Lock|
 
-### keys > standard list
+## keys > standard list
 * ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key** (Common | Elemental)
 * ![stone_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png) **Stone Key** (Common | Elemental)
 * ![ember_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key_item.png) **Ember Key** (Scarce | Elemental)
@@ -32,7 +30,7 @@ You can view the key's attributes by hovering over the item in your inventory.
 * ![spider_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/spider_key.png) **Spider** (Scarce | Mob)
 * ![wither_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wither_key.png) **Wither** (Scarce | Wither)
 
-### keys > specials list
+## keys > specials list
 * **![pilferers_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
   * Unlocks **common** and **uncommon** locks
   * Rarity = common
@@ -70,15 +68,15 @@ You can view the key's attributes by hovering over the item in your inventory.
   * Craftable = false
   * Success Probability = 95%
 
-## Key Ring
+# Key Ring
 A key ring ![key_ring](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/key_ring.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
 
-## Locks
+# Locks
 **Locks** are used to lock treasure chests. All locks have a corresponding [Key](#Keys) that it is used to unlock it. However, certain locks can be unlocked by special keys and lock picks.
 You can view the lock's attributes by hovering over the item in your inventory.
 You can re-use locks to protect your own loot that is stored in treasure chests.
 
-### locks > list
+## locks > list
 * ![wood_lock](https://user-images.githubusercontent.com/17928819/90846387-016ed000-e336-11ea-96e9-58a722c44be2.png) **Wood Lock** (Common)
 * ![stone_lock2](https://user-images.githubusercontent.com/17928819/90846668-a2f62180-e336-11ea-8f95-041fa45a5419.png) **Stone Lock** (Common)
 * ![iron_lock](https://user-images.githubusercontent.com/17928819/90846416-1481a000-e336-11ea-961f-d66c931e2d1a.png) **Iron Lock** (Uncommon)
@@ -91,7 +89,7 @@ You can re-use locks to protect your own loot that is stored in treasure chests.
 * ![spider_lock](https://user-images.githubusercontent.com/17928819/90847207-003ea280-e338-11ea-99cd-77521e9f31a8.png) **Spider Lock** (Scarce)
 * ![wither_lock](https://user-images.githubusercontent.com/17928819/90847203-ffa60c00-e337-11ea-9d9a-9e74ef19fd01.png) **Wither Lock** (Scarce)
 
-### locks > attributes
+## locks > attributes
 * "name" - the name of the lock.  
 * "category" - the category that the lock belongs to. Can be one of: BASIC, METALS, GEMS, MAGIC, POTION, MOB, CRYPTID, MYTHICAL, WITHER, UNIQUE. (Currently only basic, metals, gems, mob and wither are used).
 * "rarity" - the [rarity](#Rarities) of the lock. Determines which locks are used when generating chests. ie a chest with a rare loot table will use rare locks.
