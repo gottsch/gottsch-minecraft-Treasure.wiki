@@ -3,17 +3,10 @@
 
 # Treasure2
 <p align="center">
-Who doesn't like finding <b>loot</b>? It is always fun to find <b>free stuff</b>!
+<b>Explore and discover buried treasure containing coins, gems, jewelry, magical charms and other items!</b>
 </p>
 
-The objective to **Treasure2!** is simple - find hidden treasure chests and get the loot! Treasure chests may be secured by a various assortment of **[locks](#Locks)** and can only be unlocked by finding the corresponding **[keys](#Keys)**. Finding the correct keys is an adventure unto itself.
-
-_Current Versions_
-**Minecraft**: **1.12.2**
-**Forge**: **14.23.5.2859**
-> NOTE Treasure2 for MC1.16.5 is not being actively developed, nor supported.
-
-> **NOTE Current documentation references MC1.12.2 version unless otherwise noted.**
+The objective to **Treasure2** is simple - find hidden treasure **[chests](#Chests)** and get the loot! Treasure chests may be secured by a various assortment of **[locks](#Locks)** and can only be unlocked by finding the corresponding **[keys](#Keys)**. Finding the correct keys is an adventure unto itself.
 
 # Config
 Beginning with v1.7.0 all config files have been merged into one main config (treasure2-cX.X.cfg). The config filename is appended with a version so that any developmental updates to the config that may cause conflicts will not interfere with previous versions. See the [config page](Config) for more detatils.
