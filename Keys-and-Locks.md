@@ -6,9 +6,9 @@ You can view the key's attributes by hovering over the item in your inventory.
 * "name" - the name of the key.
 * "rarity" - the [rarity](#Rarities) of the key. Indicates the likelihood of finding the key in treasure loot.
 * "category" - the category that the key belongs to. Can be one of: ELEMENTAL, METALS, GEMS, MOB, WITHER.
-* "breakable" - indicates whether the key can break. Keys will break if the success probability is not met or if used in the incorrect lock(s).
+* "breakable" - indicates whether the key can break. Keys will break if the success probability is not met or if used in the incorrect lock(s). Should not be confused with max. uses.
 * "craftable" - indicates whether the key can be crafted.
-* "max. uses" - the number of times a key can be used successfully or unsuccessfully.
+* "max. uses" - the number of times a key can be used successfully or unsuccessfully before being consumed.
 
 > **Note**: Keys are non-stackable. However, keys are mergeable. By placing 2 keys in an [anvil](https://minecraft.fandom.com/wiki/Anvil) you can merge them, which will combine their max. uses in the resultant key, up to a max of 1000 uses.
 
@@ -33,33 +33,12 @@ You can view the key's attributes by hovering over the item in your inventory.
 
 | |Name|Rarity|Breakable|Craftable|Use On|Success %|
 |--|--|--|--|--|--|--|
-|![pilferers lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png)|[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)|Common|Yes|Yes|Common Locks<br>Uncommon Locks|Common = 24%<br>Uncommon = 12%|
-|![thiefs lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/thiefs_lock_pick.png)|[Thief's Lock Pick](https://www.dictionary.com/browse/thief)|Uncommon|Yes|Yes|Common Locks<br>Uncommon Locks<br>Scarce Locks|Common = 32%<br>Uncommon = 24%<br>Scarce = 16%|
-
-* **![lightning key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/lightning_key.png) [Lightning Key]**
-  * Unlocks all **elemental** locks (wood, stone, leaf, ember)
-  * Rarity = scarce
-  * Breakable = false
-  * Craftable = false
-  * Success Probability = 95%
-* **![skeleton_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/skeleton_key.png) [Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)**
-  * Unlocks **common**, **uncommon**, **scarce**, and **rare** (excluding wither) locks
-  * Rarity = rare
-  * Breakable = false
-  * Craftable = false
-  * Success Probability = 95%
-* **![metallurgists_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/metallurgists_key.png) [Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)**
-  * Unlocks all **metal** locks (iron and gold)
-  * Rarity = rare
-  * Breakable = false
-  * Craftable = false
-  * Success Probability = 95%
-* ![jewelled_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/jewelled_key.png) **Jewelled Key**
-  * Unlocks all **gem** locks (diamond, emerald, ruby, sapphire)
-  * Rarity = epic
-  * Breakable = false
-  * Craftable = false
-  * Success Probability = 95%
+|![pilferers lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png)|[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)|Common|Yes|Yes|Common,<br>Uncommon Locks|Common = 24%<br>Uncommon = 12%|
+|![thiefs lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/thiefs_lock_pick.png)|[Thief's Lock Pick](https://www.dictionary.com/browse/thief)|Uncommon|Yes|Yes|Common,<br>Uncommon,<br>Scarce Locks|Common = 32%<br>Uncommon = 24%<br>Scarce = 16%|
+|![lightning key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/lightning_key.png)|Lightning Key|Scarce|No|No|Elemental Locks|95%|
+|![skeleton_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/skeleton_key.png)|[Skeleton Key](https://www.dictionary.com/browse/skeleton-key?)|Rare|No|No|Common,<br>Uncommon,<br>Scarce (excluding Wither),<br>Rare Locks|95%|
+|![metallurgists_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/metallurgists_key.png)|[Metallurgist's Key](https://www.dictionary.com/browse/metallurgist)|Rare|No|No|Metal Locks|95%|
+|![jewelled_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/jewelled_key.png)|Jewelled Key|Epic|No|No|Gem Locks|95%|
 
 # Key Ring
 A key ring ![key_ring](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/key_ring.png) is a special container that only holds keys. You can save valuable inventory space by placing your keys in a key ring. You can use a key ring to unlock chests just as you would use a key. A key ring will check all keys it contains to determine if the key is able to unlock a lock, and then attempt to unlock it.
