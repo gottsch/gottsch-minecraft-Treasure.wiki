@@ -5,12 +5,14 @@ You can view the key's attributes by hovering over the item in your inventory.
 ## keys > attributes
 * "name" - the name of the key.
 * "rarity" - the [rarity](#Rarities) of the key. Indicates the likelihood of finding the key in treasure loot.
-* "category" - the category that the key belongs to. Can be one of: BASIC, METALS, GEMS, MAGIC, POTION, MOB, CRYPTID, MYTHICAL, WITHER, UNIQUE. (Currently only basic, metals, gems, mob and wither are used).
+* "category" - the category that the key belongs to. Can be one of: ELEMENTAL, METALS, GEMS, MOB, WITHER.
 * "breakable" - indicates whether the key can break. Keys will break if the success probability is not met or if used in the incorrect lock(s).
 * "craftable" - indicates whether the key can be crafted.
 * "max. uses" - the number of times a key can be used successfully or unsuccessfully.
 
 > **Note**: Keys are non-stackable. However, keys are mergeable. By placing 2 keys in an [anvil](https://minecraft.fandom.com/wiki/Anvil) you can merge them, which will combine their max. uses in the resultant key, up to a max of 1000 uses.
+
+## keys > standard list
 
 | |Name|Rarity|Category|Breakable|Craftable|Use On|
 |--|--|--|--|--|--|--|
@@ -18,37 +20,22 @@ You can view the key's attributes by hovering over the item in your inventory.
 |![stone key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png)|Stone Key|Common|Elemental|Yes|No|Stone Lock|
 |![ember key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key_item.png)|Ember Key|Scarce|Elemental|Yes|No|Ember Lock<br>Wood Lock|
 |![leaf key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/leaf_key.png)|Leaf Key|Uncommon|Elemental|Yes|No|Leaf Lock|
-|![iron key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/iron_key32.png)|Iron Key|Uncommon|Metal|Yes|No|Iron Lock|
-|![gold key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key32.png)|Gold Key|Scarce|Metal|Yes|No|Gold Lock|
-
-
-## keys > standard list
-* ![wood_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wood_key.png) **Wood Key** (Common | Elemental)
-* ![stone_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/stone_key.png) **Stone Key** (Common | Elemental)
-* ![ember_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ember_key_item.png) **Ember Key** (Scarce | Elemental)
-* ![leaf_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/leaf_key.png) **Leaf Key** (Uncommon | Elemental)
-* ![iron_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/iron_key.png) **Iron Key** (Uncommon | Metals)
-* ![gold_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key.png) **Gold Key** (Scarce | Metals)
-* ![diamond_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/diamond_key.png) **Diamond** (Rare | Gems)
-* ![emerald_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/emerald_key.png) **Emerald** (Rare | Gems)
-* ![ruby_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ruby_key.png) **Ruby** (Epic | Gems)
-* ![sapphire_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/sapphire_key.png) **Sapphire** (Epic | Gems)
-* ![spider_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/spider_key.png) **Spider** (Scarce | Mob)
-* ![wither_key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wither_key.png) **Wither** (Scarce | Wither)
+|![iron key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/iron_key32.png)|Iron Key|Uncommon|Metals|Yes|No|Iron Lock|
+|![gold key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/gold_key32.png)|Gold Key|Scarce|Metals|Yes|No|Gold Lock|
+|![diamond key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/diamond_key32.png)|Diamond Key|Rare|Gems|Yes|No|Diamond Lock|
+|![emerald key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/emerald_key32.png)|Emerald Key|Rare|Gems|Yes|No|Emerald Lock|
+|![ruby key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/ruby_key32.png)|Ruby Key|Epic|Gems|Yes|Yes|Ruby Lock|
+|![sapphire key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/sapphire_key32.png)|Sapphire Key|Epic|Gems|Yes|Yes|Sapphire Lock|
+|![spider key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/spider_key32.png)|Spider Key|Scarce|Mob|Yes|Yes|Spider Lock|
+|![wither key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/wither_key32.png)|Wither Key|Scarce|Wither|Yes|Yes|Wither Lock|
 
 ## keys > specials list
-* **![pilferers_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png) [Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)**
-  * Unlocks **common** and **uncommon** locks
-  * Rarity = common
-  * Breakable = true
-  * Craftable = true
-  * Success Probability: common = 24%, uncommon = 12%
-* **![thiefs_lock_pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/thiefs_lock_pick.png) [Thief's Lock Pick](https://www.dictionary.com/browse/thief)**
-  * Unlocks **common**, **uncommon** and **scarce** locks
-  * Rarity = uncommon
-  * Breakable = true
-  * Craftable = true
-  * Success Probability: common = 32%, uncommon = 24%, scarce = 16% 
+
+| |Name|Rarity|Breakable|Craftable|Use On|Success %|
+|--|--|--|--|--|--|--|
+|![pilferers lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/pilferers_lock_pick.png)|[Pilferer's Lock Pick](https://www.dictionary.com/browse/pilferer)|Common|Yes|Yes|Common Locks<br>Uncommon Locks|Common = 24%<br>Uncommon = 12%|
+|![thiefs lock pick](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/thiefs_lock_pick.png)|[Thief's Lock Pick](https://www.dictionary.com/browse/thief)|Uncommon|Yes|Yes|Common Locks<br>Uncommon Locks<br>Scarce Locks|Common = 32%<br>Uncommon = 24%<br>Scarce = 16%|
+
 * **![lightning key](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/items/keys/lightning_key.png) [Lightning Key]**
   * Unlocks all **elemental** locks (wood, stone, leaf, ember)
   * Rarity = scarce
