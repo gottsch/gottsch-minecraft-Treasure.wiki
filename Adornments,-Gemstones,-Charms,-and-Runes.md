@@ -1,3 +1,5 @@
+> **This page is for Minecraft 1.12.2 to 1.16.5.** Adornments, charms and runes are now part of [Magic Treasures](https://www.curseforge.com/minecraft/mc-mods/magic-treasures). See [Older Versions](Older-Versions).
+
 # Adornments
 
 > for versions **mc1.12.2-v2.x.x+**

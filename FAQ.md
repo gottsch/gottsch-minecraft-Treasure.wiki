@@ -1,12 +1,37 @@
-## Q: Will Treasure2 be availabe for versions of Minecraft after 1.12.2 (ie 1.14.2, 1.15.2, 1.16.x)?
-A: Yes, As of 8/2/2020, I am currently working on porting GottschCore (required library) over to 1.15.2. But I am also taking a break from modding during the summer.
+# FAQ
 
-## Q: How do I add loot items to Treasure2 chests?
-A:
-* See [Loot Tables](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki#Loot-Tables) for how loot tables are setup in Treasure2.
-* See [Minecraft Loot Tables](https://minecraft.gamepedia.com/Loot_table) for how to edit loot tables.
+### My key won't open the chest
 
-## Q: Treasure2 / Dungeons2 / GottschCore throws an error when used with Corail Tombstone. How do I fix it?
-A: You cannot use my mods with later versions of Corail Tombstone. Tombstone is specifically programmed not to work with my mods at this time. _**There is nothing <u>I</u> can do to "fix" this issue**_. You can download previous versions of Tombstone (version 3.6.8 and prior) or you can copy the Treasure2 github repo, change the MODID, and compile it yourself. There are some drawbacks to this method though. You would have to update all the loot tables to reflect the new MODID in order for Treasure2 specific items to appear in chests. As well, anyone you play with will have to have the same copy as you.
+Hold the key and **sneak + use** it. Check that it fits one of the chest's locks: hover over the key to see what it opens, or see [Keys and Locks](Keys-and-Locks#locks).
 
-### **Update:** The newest versions of Corail Tombstone has been updated to allow mods to work with it that were previously blocked.
+### Nothing opens the Wither Chest
+
+Only a Wither Key or the One Key does. You can [craft a Wither Key](Wither-Groves#the-treasure) from what grows in the grove.
+
+### I can't find any treasure
+
+New treasure only appears in chunks that haven't generated yet, so go somewhere new. Sites are hundreds of blocks apart. If you can use commands, `/locate structure` finds the nearest one: see [Commands](Commands#useful-minecraft-commands).
+
+### Can I turn off mimics, or the Wither Grove's mist?
+
+Yes. See `enableMimics`, `enablePoisonFog` and `enableWitherFog` in the [Config](Config).
+
+### How do I add my own items to the chests?
+
+With a datapack. See [Loot Tables and Datapacks](Loot-Tables#add-loot).
+
+### Do I need Magic Treasures?
+
+No, but the two are made to go together. With [Magic Treasures](https://www.curseforge.com/minecraft/mc-mods/magic-treasures) installed, treasure chests also hold magic jewelry, gems, spells and recipes. The rings, charms and runes that older versions of Treasure2 had are now part of that mod.
+
+### Are there loot packs for other mods?
+
+Yes, for [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/treasure2-twilight-forest-loot-pack) and [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/treasure2-undergarden-loot-pack). They add those mods' items to treasure chests. Check each page for the Minecraft versions it supports.
+
+### Does it work with biome mods?
+
+Yes. Treasure generates in any biome tagged as Overworld, and Biomes O' Plenty and Biomes We've Gone have built-in support, including their forest, jungle and desert wells.
+
+### Can I move my world to a newer Minecraft version?
+
+From 1.21.1 to 26.1.2, yes: chests, locks and loot carry over. From 1.20.1, no. See [Versions](Versions#moving-a-world).

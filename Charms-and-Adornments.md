@@ -1,3 +1,5 @@
+> **This page is for Minecraft 1.12.2 to 1.16.5.** Adornments, charms and runes are now part of [Magic Treasures](https://www.curseforge.com/minecraft/mc-mods/magic-treasures). See [Older Versions](Older-Versions).
+
 _Charms_ are enchantment-like buffs and de-buffs. _Charmed items_ are items that contain one or more charms. Silver Coins, Gold Coins, Rubies and Sapphires can contain charms. There are two types of charms and charmed items - [Standard](#Standard-Charms) and [Special](#Special-Charms). [Standard charmed items](#Standard-Charmed-Items) are dynamically generated in treasure chests\loot tables and can not be accessed in the Treasure tab. [Special charmed items](#Special-Charmed-Items) are specific, rare items with multiple standard and special level (and beyond) charms.
 
 Charms have a "Uses" or "Amount" value, which dictates how many times a charm can be used or how much of something (ex. hearts) a charm can provide. Currently, charms can not be recharged, so once its amount is depleted, it no longer works. 

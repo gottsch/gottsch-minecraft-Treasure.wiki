@@ -1,10 +1,26 @@
-### Gameplay
+**[Home](Home)**
 
-![Rarities](images/items/silver_coin.png) [Rarities](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Rarities)<br>
-<img src="images/chests/crate-chest-profile.png" width="16" alt="Chests"/> [Chests](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Chests)<br>
-![Gold Key](images/items/keys/gold_key.png) [Keys and Locks](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Keys-and-Locks)<br>
-![Gold Ring](images/items/adornments/ruby_gold_ring.png) [Adornments, Gemstones, Charms, and Runes](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Adornments,-Gemstones,-Charms,-and-Runes)<br>
+**Start**
+- [Getting Started](Getting-Started)
 
-### Configuration
+**How to**
+- [Where to Find Treasure](Where-to-Find)
+- [Keys and Locks](Keys-and-Locks)
+- [Wishing Wells](Wishing-Wells)
+- [Wither Groves](Wither-Groves)
+- [Crafting](Crafting)
 
-![Loot Tables](images/items/config.png) [Loot Tables](https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/Loot-Tables)<br>
+**Reference**
+- [Chests](Chests)
+- [Rarities](Rarities)
+- [Weapons](Weapons)
+- [Mimics and Bound Souls](Mimics-and-Bound-Souls)
+- [FAQ](FAQ)
+
+**Servers and modpacks**
+- [Config](Config)
+- [Commands](Commands)
+- [Loot Tables and Datapacks](Loot-Tables)
+- [Chest API](Chest-API)
+- [Versions](Versions)
+- [Older Versions](Older-Versions)
