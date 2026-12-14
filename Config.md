@@ -60,7 +60,7 @@ The options are the same in every version. How often treasure generates, and wha
 | `scanForItemRadius` | 4 | How far from you, in blocks, a tossed item is noticed |
 | `scanForWellRadius` | 1 | How far from the item a well is looked for |
 | `scanMinBlockCount` | 2 | How many well blocks must be near the item |
-| `cloverProbability` | 5.0 | % chance that a Four-Leaf Clover grows beside a well. **Has no effect at the moment** |
+| `cloverProbability` | 5.0 | % chance that each flower around a new well is a Four-Leaf Clover instead. Works from 5.2.2 and 4.2.3 |
 
 ### mobs
 

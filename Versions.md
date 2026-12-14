@@ -2,9 +2,9 @@
 
 | Minecraft | Loader | Treasure2 | GottschCore |
 |---|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.130+ | 5.2.1 | 2.10.0+ |
-| 1.21.1 | NeoForge 21.1.117+ | 5.2.1 | 2.6.0+ |
-| 1.20.1 | Forge 47+ | 4.2.2 | 2.5.1+ |
+| 26.1.2 | NeoForge 26.1.2.130+ | 5.2.2 | 2.10.0+ |
+| 1.21.1 | NeoForge 21.1.117+ | 5.2.2 | 2.6.0+ |
+| 1.20.1 | Forge 47+ | 4.2.3 | 2.5.1+ |
 
 [GottschCore](https://www.curseforge.com/minecraft/mc-mods/gottschcore) is required. Everything else is optional:
 
@@ -35,5 +35,6 @@ The chests, keys, odds, recipes and config options are the same. What isn't:
 
 ## Changelogs
 
+- [26.1.2](https://github.com/gottsch/gottsch-minecraft-neoforge-Treasure/blob/26.1.2-main/CHANGELOG.md)
 - [1.21.1](https://github.com/gottsch/gottsch-minecraft-neoforge-Treasure/blob/1.21.1-main/CHANGELOG.md)
 - [1.20.1](https://github.com/gottsch/gottsch-minecraft-Treasure/blob/1.20.1-main/CHANGELOG.md)

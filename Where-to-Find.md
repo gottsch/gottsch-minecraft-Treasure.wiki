@@ -26,7 +26,9 @@ Wells have loot of their own, and about half of the wells in deserts have a trea
 
 ## Treasure maps
 
-When you first open a treasure chest, there's a 20% chance that it also holds a map to another chest nobody has found yet. The map is only added if the world already has such a chest, and it needs an empty slot.
+When you first open a treasure chest, there's a 20% chance that it also holds a map to another chest nobody has found yet. The map leads to a better chest than the one it's in if there is one, and its name tells you that chest's rarity. The map is only added if the world already has such a chest, and it needs an empty slot.
+
+> Before 5.2.2 (1.21.1 and 26.1.2) and 4.2.3 (1.20.1), a map could lead to any chest, whatever its name said.
 
 ## In Minecraft's own chests
 

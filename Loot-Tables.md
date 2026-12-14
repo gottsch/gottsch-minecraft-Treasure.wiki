@@ -14,7 +14,7 @@ Put an extra table in an **injects** folder. It's rolled on top of the chest's o
 data/treasure2/loot_table/injects/chests/<rarity>/<any name>.json
 ```
 
-`<rarity>` is `common`, `uncommon`, `scarce`, `rare`, `epic`, `legendary`, `mythical`, `skull`, `gold_skull`, `cauldron` or `wither`. Wishing wells have folders too: `injects/wishables/<rarity>/`, from `common` to `epic`.
+`<rarity>` is `common`, `uncommon`, `scarce`, `rare`, `epic`, `legendary`, `mythical`, `skull`, `gold_skull`, `crystal_skull`, `cauldron` or `wither`. (`crystal_skull` goes to the wrong chests before 5.2.2 and 4.2.3.) Wishing wells have folders too: `injects/wishables/<rarity>/`, from `common` to `epic`.
 
 It must be in the `treasure2` namespace, and every pool needs a `name`. This one gives some Rare chests a trident:
 

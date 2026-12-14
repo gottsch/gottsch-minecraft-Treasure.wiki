@@ -26,9 +26,11 @@ It costs you the well: its blocks turn back into plain stone. You have been warn
 
 ## Make your own well
 
-<img src="images/icons/clover.png" width="28" alt=""> **Four-Leaf Clovers** can be found in Rare and better chests.
+<img src="images/icons/clover.png" width="28" alt=""> **Four-Leaf Clovers** sometimes grow among the flowers around a wishing well. Rare and better chests can hold them too. They can be picked, but not planted again.
 
 Use a clover on something built from cobblestone, mossy cobblestone, stone bricks or mossy stone bricks to make it a wishing well. It changes the blocks within 4 blocks of where you used it, as long as they touch each other.
+
+> Clovers only grow at wells generated in 5.2.2 (1.21.1 and 26.1.2), 4.2.3 (1.20.1) or later.
 
 ## Desert treasure rooms
 
